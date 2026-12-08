@@ -2,11 +2,38 @@
 
 État : **estimation sur carte, rien n'est vérifié en jeu.** Ce document sert à choisir quoi aller compter sur place.
 
-## Correction du 8 décembre 2026 : l'échelle n'est pas carrée
+## Ce qui est fiable dans ce document
 
-Le premier relevé supposait 4,4 px par case dans les deux sens. En calant la carte du guide sur le rendu de [The Routepedia](https://theroutepedia.com/pokemon-x/route-15) (vue de dessus, objets placés en coordonnées du jeu : 8 px par case en largeur, 6,13 en hauteur), on trouve pour la carte du guide **4,18 px par case en largeur et 3,63 en hauteur**. Mesuré sur la route 15 seulement, supposé valable pour les autres cartes.
+**Seule la section « Relevé à l'échelle de chaque carte » fait foi.** Les sections suivantes (« La règle qui trie tout » mise à part) sont l'historique de deux relevés faux, gardés pour mémoire :
 
-Conséquence : dans le tableau « Les candidats » ci-dessous, **les hauteurs sont sous-estimées d'environ 20 %** (une bande lue « 4 de haut » en fait plutôt 5). Les trois grilles en fin de document ont été relues à la bonne échelle. Contrôle : la route 15 relue ainsi redonne le bloc de 4 x 4 et la bande de 8 de la grille de Morgan.
+1. premier relevé : 4,4 px par case partout ;
+2. deuxième relevé : 4,18 x 3,63 px partout, calé sur la route 15.
+
+Les deux supposaient la même échelle sur toutes les cartes. C'est faux : chaque carte du guide a la sienne, de 3,6 à 7,4 px par case. Morgan l'a vu sur la route 18, où le carré annoncé 8 x 9 fait 5 x 5 en jeu.
+
+## Relevé à l'échelle de chaque carte
+
+Méthode : la taille d'une case est mesurée sur chaque carte par la répétition du motif de l'herbe (autocorrélation). Trois points de contrôle : la route 18 donne 5 x 5 (vérifié en jeu par Morgan), la route 5 donne le bloc dont Morgan a confirmé les cases douteuses, la route 15 redonne le bloc de 4 x 4 de sa grille.
+
+| Route | Case sur la carte (px) | Plus grand rectangle plein (pessimiste ~ optimiste) | Verdict |
+| --- | --- | --- | --- |
+| 5 | 3,95 x 3,60 | fleurs : 9 x 8 ~ 11 x 9, puis 8 x 6 ~ 9 x 6 ; herbe : 7 x 6 | **Passe la barre** |
+| 16 | 4,25 x 4,00 | 10 x 8 ~ 11 x 7 ; bande 6 x 15 | **Passe la barre** |
+| 6 | 5,90 x 5,55 | herbes très hautes : 6 x 17 à 6 x 21 | 6 de large, et radar incertain |
+| 7 | 3,90 x 3,60 | 13 x 5, 14 x 4 | Trop mince |
+| 8 | 4,45 x 4,30 | 8 x 5 | Trop mince |
+| 11 | 7,00 x 7,35 | 3 x 11 | Trop mince |
+| 12 | 4,40 x 4,30 | 10 x 5, 8 x 5 | Trop mince |
+| 15 | 4,18 x 3,63 | le L de la grille actuelle | Référence (355 relances) |
+| 18 | 6,55 x 6,30 | 5 x 5, 4 x 6 | Trop petit |
+| 19 | 6,25 x 5,95 | 9 x 3 | Trop mince |
+| 22 | 4,75 x 4,75 | 8 x 5 | Trop mince |
+| 2, 10, 21 | — | l'herbe a la couleur du sol, lecture impossible | Inconnu |
+| 3, 4, 14, 20 | — | pas de carte exploitable | Inconnu |
+
+Grilles en notation d'échiquier : [route 16](reperage/grille-estimee-route-16.png) (131 à 139 relances selon les cases douteuses), [route 5](reperage/grille-estimee-route-5.png) (124 relances, cases douteuses confirmées en herbe par Morgan).
+
+Sources croisées : cartes du guide (Poképédia, identiques à Bulbapedia) pour les herbes ; [The Routepedia](https://theroutepedia.com/pokemon-x) pour la géométrie exacte, sans les herbes ; la carte de [Pokékalos](https://www.pokekalos.fr/jeux/3ds/xy/map/) est une vue d'ensemble de la région, sans détail des routes.
 
 ## Méthode
 
@@ -62,17 +89,3 @@ Donc : **il faut au moins 7 cases dans les deux sens.** Une longue bande de 3 à
 4. **Route 18**, les deux carrés de l'ouest : lequel fait au moins 7 x 7 ?
 5. **Route 15**, bloc du centre : contient-il un rectangle de 7 x 7 ? Sinon le L reste le meilleur.
 6. **Routes 2, 3, 4, 10, 14, 19, 20, 21** : y a-t-il un patch d'au moins 7 x 7 ? Si non, la route est classée Naufragé d'office.
-
-## Grilles estimées à confirmer (relues à l'échelle corrigée)
-
-Notation d'échiquier : colonne en lettre, rangée en chiffre, nord en haut. Les cases « ? » sont douteuses. Relances calculées par le modèle, Pokémon à 10 %, capture.
-
-| Patch | Forme lue | Si les « ? » ne sont pas de l'herbe | Si elles le sont |
-| --- | --- | --- | --- |
-| [Route 16](reperage/grille-estimee-route-16.png), herbe jaune sous l'escalier | environ 11 x 8, plus une avancée au nord-est | 110 | 96 |
-| [Route 5](reperage/grille-estimee-route-5.png), grand bloc de fleurs sombres | environ 9 x 10, élargi en haut | 140 | 119 |
-| [Route 18](reperage/grille-estimee-route-18.png), premier carré d'herbe à l'ouest | 8 x 9 | 191 | 173 |
-
-- Route 15, bloc du centre : trop mince. Le L du sud-est reste le meilleur de la route.
-- Bandes des routes 7, 8, 11, 12 et 22 : même corrigées en hauteur (5 ou 6 cases), elles restent sous la barre des 7.
-- Route 6 : aucune source ne confirme le radar dans les herbes très hautes de X / Y. En 4e génération, elles ne bougent pas ; dans le code décompilé, un attribut de terrain est exclu du tirage. À tester en 30 secondes sur place.
