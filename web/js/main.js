@@ -24,7 +24,11 @@ function node(tag, props = {}, children = []) {
 const versions = (p) => node("span", { className: "ver" },
   p.versions.map((v) => node("b", { className: v, textContent: v.toUpperCase(), title: `Pokémon ${v.toUpperCase()}` })));
 
-const sprite = (p) => node("img", { className: "sprite", src: spriteUrl(p.dex), alt: "", loading: "lazy" });
+function sprite(p) {
+  const img = node("img", { className: "sprite", src: spriteUrl(p.dex), alt: "", loading: "lazy" });
+  img.addEventListener("error", () => { img.style.visibility = "hidden"; });
+  return img;
+}
 
 function current() {
   const route = state.data.routes.find((r) => r.id === state.route);
