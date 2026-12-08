@@ -90,19 +90,19 @@
   "grades": [
    {
     "id": "balade",
-    "below": 60
+    "below": 100
    },
    {
     "id": "endurance",
-    "below": 120
+    "below": 150
    },
    {
     "id": "tenacite",
-    "below": 240
+    "below": 250
    },
    {
     "id": "cauchemar",
-    "below": 480
+    "below": 500
    },
    {
     "id": "naufrage",
@@ -125,6 +125,9 @@
    "legend": {
     "v": "fleurs-violettes"
    },
+   "radar": [
+    "v"
+   ],
    "rows": [
     "................",
     "................",
@@ -621,7 +624,7 @@
        "resets": 74.0,
        "start_radars": 20.0,
        "effort": 133.0,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.025
       },
       "ko": {
@@ -2496,7 +2499,7 @@
        "resets": 74.0,
        "start_radars": 20.0,
        "effort": 133.0,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.025
       },
       "ko": {
@@ -3433,7 +3436,7 @@
        "resets": 74.0,
        "start_radars": 20.0,
        "effort": 133.0,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.025
       },
       "ko": {
@@ -6247,7 +6250,7 @@
        "resets": 74.0,
        "start_radars": 3.3,
        "effort": 99.9,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.025
       },
       "ko": {
@@ -8606,6 +8609,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "..........................",
     "..........................",
@@ -9163,7 +9169,7 @@
        "resets": 59.4,
        "start_radars": 10.0,
        "effort": 96.3,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0209
       },
       "ko": {
@@ -10213,7 +10219,7 @@
        "resets": 59.4,
        "start_radars": 10.0,
        "effort": 96.3,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0209
       },
       "ko": {
@@ -11263,7 +11269,7 @@
        "resets": 59.4,
        "start_radars": 10.0,
        "effort": 96.3,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0209
       },
       "ko": {
@@ -12313,7 +12319,7 @@
        "resets": 59.4,
        "start_radars": 10.0,
        "effort": 96.3,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0209
       },
       "ko": {
@@ -13363,7 +13369,7 @@
        "resets": 59.4,
        "start_radars": 2.9,
        "effort": 78.9,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0209
       },
       "ko": {
@@ -13881,7 +13887,7 @@
        "resets": 67.8,
        "start_radars": 2.9,
        "effort": 133.7,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0174
       }
      }
@@ -14413,7 +14419,7 @@
        "resets": 59.4,
        "start_radars": 10.0,
        "effort": 96.3,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0209
       },
       "ko": {
@@ -16512,7 +16518,7 @@
        "resets": 59.4,
        "start_radars": 10.0,
        "effort": 96.3,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0209
       },
       "ko": {
@@ -17561,7 +17567,7 @@
        "resets": 59.4,
        "start_radars": 10.0,
        "effort": 96.3,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0209
       },
       "ko": {
@@ -18104,6 +18110,9 @@
    "legend": {
     "v": "fleurs-violettes"
    },
+   "radar": [
+    "v"
+   ],
    "rows": [
     "................................",
     "................................",
@@ -23069,7 +23078,7 @@
        "resets": 73.1,
        "start_radars": 20.0,
        "effort": 131.7,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0165
       },
       "ko": {
@@ -25265,7 +25274,7 @@
        "resets": 73.1,
        "start_radars": 2.9,
        "effort": 96.3,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0165
       },
       "ko": {
@@ -28022,6 +28031,9 @@
    "legend": {
     "j": "fleurs-jaunes"
    },
+   "radar": [
+    "j"
+   ],
    "rows": [
     "........jjjjjjj.jjjjjjj....",
     "........jjjjjj...jjjjj.....",
@@ -29267,7 +29279,7 @@
        "resets": 40.2,
        "start_radars": 10.0,
        "effort": 69.7,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0224
       },
       "ko": {
@@ -30469,7 +30481,7 @@
        "resets": 46.8,
        "start_radars": 10.0,
        "effort": 137.7,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0188
       }
      }
@@ -31665,7 +31677,7 @@
        "resets": 40.7,
        "start_radars": 5.0,
        "effort": 61.2,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0224
       },
       "ko": {
@@ -34067,7 +34079,7 @@
        "resets": 40.2,
        "start_radars": 10.0,
        "effort": 69.7,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0224
       },
       "ko": {
@@ -35269,7 +35281,7 @@
        "resets": 46.8,
        "start_radars": 10.0,
        "effort": 137.7,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0188
       }
      }
@@ -36477,7 +36489,7 @@
        "resets": 40.2,
        "start_radars": 10.0,
        "effort": 69.7,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0224
       },
       "ko": {
@@ -37679,7 +37691,7 @@
        "resets": 46.8,
        "start_radars": 10.0,
        "effort": 137.7,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0188
       }
      }
@@ -40077,7 +40089,7 @@
        "resets": 46.9,
        "start_radars": 3.3,
        "effort": 99.9,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0188
       }
      }
@@ -41273,7 +41285,7 @@
        "resets": 40.7,
        "start_radars": 5.0,
        "effort": 61.2,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0224
       },
       "ko": {
@@ -42488,6 +42500,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "...............",
     "...............",
@@ -44528,7 +44543,7 @@
        "resets": 37.3,
        "start_radars": 2.5,
        "effort": 71.7,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0206
       }
      }
@@ -48540,7 +48555,7 @@
        "resets": 37.3,
        "start_radars": 2.9,
        "effort": 76.0,
-       "grade": "endurance",
+       "grade": "balade",
        "shiny_radar": 0.0206
       }
      }
@@ -50567,6 +50582,9 @@
    "legend": {
     "f": "fleurs-rouges"
    },
+   "radar": [
+    "f"
+   ],
    "rows": [
     "...............",
     "...............",
@@ -54585,6 +54603,9 @@
    "legend": {
     "j": "fleurs-jaunes"
    },
+   "radar": [
+    "j"
+   ],
    "rows": [
     ".....................",
     ".....................",
@@ -59927,6 +59948,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     ".............",
     ".............",
@@ -63729,6 +63753,9 @@
    "legend": {
     "j": "fleurs-jaunes"
    },
+   "radar": [
+    "j"
+   ],
    "rows": [
     "..............",
     "..........jj..",
@@ -67147,6 +67174,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "...........",
     "...........",
@@ -69222,7 +69252,7 @@
        "resets": 76.0,
        "start_radars": 25.0,
        "effort": 143.4,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0165
       },
       "ko": {
@@ -71673,7 +71703,7 @@
        "resets": 76.0,
        "start_radars": 25.0,
        "effort": 143.4,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0165
       },
       "ko": {
@@ -72491,7 +72521,7 @@
        "resets": 76.0,
        "start_radars": 16.7,
        "effort": 130.6,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0165
       },
       "ko": {
@@ -77004,6 +77034,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     ".............",
     ".............",
@@ -78078,7 +78111,7 @@
        "resets": 100.1,
        "start_radars": 5.0,
        "effort": 140.7,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0199
       },
       "ko": {
@@ -79472,7 +79505,7 @@
        "resets": 100.1,
        "start_radars": 5.0,
        "effort": 140.7,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0199
       },
       "ko": {
@@ -85054,7 +85087,7 @@
        "resets": 100.1,
        "start_radars": 5.0,
        "effort": 140.7,
-       "grade": "tenacite",
+       "grade": "endurance",
        "shiny_radar": 0.0199
       },
       "ko": {
@@ -85417,6 +85450,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "...............",
     "...............",
@@ -88476,6 +88512,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "......................",
     "......................",
@@ -88740,7 +88779,7 @@
        "resets": 179.8,
        "start_radars": 5.0,
        "effort": 247.5,
-       "grade": "cauchemar",
+       "grade": "tenacite",
        "shiny_radar": 0.0121
       },
       "ko": {
@@ -90126,7 +90165,7 @@
        "resets": 179.8,
        "start_radars": 5.0,
        "effort": 247.5,
-       "grade": "cauchemar",
+       "grade": "tenacite",
        "shiny_radar": 0.0121
       },
       "ko": {
@@ -92219,6 +92258,9 @@
    "legend": {
     "v": "fleurs-violettes"
    },
+   "radar": [
+    "v"
+   ],
    "rows": [
     "............",
     "............",
@@ -92475,7 +92517,7 @@
        "resets": 164.2,
        "start_radars": 10.0,
        "effort": 241.9,
-       "grade": "cauchemar",
+       "grade": "tenacite",
        "shiny_radar": 0.0152
       },
       "ko": {
@@ -92925,7 +92967,7 @@
        "resets": 164.2,
        "start_radars": 10.0,
        "effort": 241.9,
-       "grade": "cauchemar",
+       "grade": "tenacite",
        "shiny_radar": 0.0152
       },
       "ko": {
@@ -94514,6 +94556,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "...hhhh..h.hhhhhhh..",
     "...h....hh...hhh....",
@@ -94822,7 +94867,7 @@
        "resets": 150.0,
        "start_radars": 20.0,
        "effort": 240.5,
-       "grade": "cauchemar",
+       "grade": "tenacite",
        "shiny_radar": 0.0167
       },
       "ko": {
@@ -97490,7 +97535,7 @@
        "resets": 150.0,
        "start_radars": 20.0,
        "effort": 240.5,
-       "grade": "cauchemar",
+       "grade": "tenacite",
        "shiny_radar": 0.0167
       },
       "ko": {
@@ -98839,6 +98884,9 @@
    "legend": {
     "j": "fleurs-jaunes"
    },
+   "radar": [
+    "j"
+   ],
    "rows": [
     "............",
     "............",
@@ -101905,6 +101953,9 @@
    "legend": {
     "j": "fleurs-jaunes"
    },
+   "radar": [
+    "j"
+   ],
    "rows": [
     "..............",
     "..............",
@@ -104937,6 +104988,10 @@
     "h": "herbe",
     "f": "fleurs-rouges"
    },
+   "radar": [
+    "f",
+    "h"
+   ],
    "rows": [
     "............",
     "............",
@@ -107015,6 +107070,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "............",
     "............",
@@ -109346,6 +109404,9 @@
    "legend": {
     "v": "fleurs-violettes"
    },
+   "radar": [
+    "v"
+   ],
    "rows": [
     "....................",
     "....................",
@@ -110213,7 +110274,7 @@
        "resets": 348.0,
        "start_radars": 10.0,
        "effort": 497.3,
-       "grade": "naufrage",
+       "grade": "cauchemar",
        "shiny_radar": 0.0139
       },
       "ko": {
@@ -111215,7 +111276,7 @@
        "resets": 348.0,
        "start_radars": 10.0,
        "effort": 497.3,
-       "grade": "naufrage",
+       "grade": "cauchemar",
        "shiny_radar": 0.0139
       },
       "ko": {
@@ -111549,7 +111610,7 @@
        "resets": 348.0,
        "start_radars": 10.0,
        "effort": 497.3,
-       "grade": "naufrage",
+       "grade": "cauchemar",
        "shiny_radar": 0.0139
       },
       "ko": {
@@ -111883,7 +111944,7 @@
        "resets": 348.0,
        "start_radars": 10.0,
        "effort": 497.3,
-       "grade": "naufrage",
+       "grade": "cauchemar",
        "shiny_radar": 0.0139
       },
       "ko": {
@@ -112064,6 +112125,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "............",
     "............",
@@ -115068,6 +115132,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "..........",
     "..........",
@@ -117329,6 +117396,9 @@
    "legend": {
     "f": "fleurs-rouges"
    },
+   "radar": [
+    "f"
+   ],
    "rows": [
     "..............",
     "..............",
@@ -120684,6 +120754,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "..............",
     "....hh........",
@@ -122305,6 +122378,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     ".........",
     ".........",
@@ -124151,6 +124227,9 @@
    "legend": {
     "h": "herbe"
    },
+   "radar": [
+    "h"
+   ],
    "rows": [
     "...........",
     "...........",
@@ -125937,6 +126016,9 @@
    "legend": {
     "j": "fleurs-jaunes"
    },
+   "radar": [
+    "j"
+   ],
    "rows": [
     "................",
     "................",
@@ -127189,6 +127271,9 @@
    "legend": {
     "j": "fleurs-jaunes"
    },
+   "radar": [
+    "j"
+   ],
    "rows": [
     "................",
     "................",

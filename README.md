@@ -16,9 +16,13 @@ Exemple, Scalpion sur la route 15 : 5 cibles depuis R, 72 % de chances d'aller �
 
 ![La même page en anglais](docs/captures/01-plan-bureau-en.png)
 
-Sous la carte, la marche à suivre en cinq étapes et les risques qui restent, chacun avec son chiffre :
+Tous les chiffres sont dans la fiche. On peut cliquer une case de la carte pour y déplacer R : la fiche se recalcule dans le navigateur, avec le même modèle (un test compare les deux calculs sur chaque plan publié).
 
-![La marche à suivre et les risques](docs/captures/02-marche-et-risques-fr.png)
+Sous la carte, la marche à suivre, puis une explication par chiffre :
+
+![La marche à suivre](docs/captures/02-marche-a-suivre-fr.png)
+
+![Comprendre les chiffres](docs/captures/06-comprendre-fr.png)
 
 ## Ce que le radar fait vraiment
 

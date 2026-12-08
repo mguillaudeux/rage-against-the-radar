@@ -37,7 +37,7 @@ function tile(g, kind, x, y, vertical = false) {
   }
 }
 
-export function drawMap(container, route, plan, lang) {
+export function drawMap(container, route, plan, lang, zone = null) {
   const rows = route.rows;
   const w = rows[0].length, h = rows.length;
   const svg = el("svg", {
@@ -60,7 +60,7 @@ export function drawMap(container, route, plan, lang) {
     }, svg, mark[lang].toUpperCase());
   }
 
-  if (plan) {
+  if (plan?.targets) {
     const over = el("g", {}, svg);
     for (const [x, y] of plan.safe) {
       el("rect", { x: x * T + 12, y: y * T + 24, width: 8, height: 3, fill: css("phosphore") }, over);
@@ -84,6 +84,13 @@ export function drawMap(container, route, plan, lang) {
       x: (sx + 0.5) * T, y: (sy + 0.5) * T + 5, "text-anchor": "middle",
       "font-family": "Silkscreen, monospace", "font-size": 14, fill: "#10282a",
     }, over, "R");
+  }
+  if (zone) {
+    const clicks = el("g", {}, svg);
+    rows.forEach((row, y) => [...row].forEach((s, x) => {
+      if (s !== zone) return;
+      el("rect", { x: x * T + 1, y: y * T + 1, width: T - 2, height: T - 2, rx: 3, fill: "transparent", "data-xy": `${x},${y}` }, clicks);
+    }));
   }
   container.replaceChildren(svg);
   return svg;

@@ -30,10 +30,10 @@ from ratr.routes import Route, load_routes
 # Paliers de difficulté : relances manuelles attendues (50 pas chacune) pour décrocher
 # une chaîne de 40, échecs compris. Les seuils sont un choix éditorial, pas une mécanique.
 GRADES: tuple[tuple[str, float], ...] = (
-    ("balade", 60),
-    ("endurance", 120),
-    ("tenacite", 240),
-    ("cauchemar", 480),
+    ("balade", 100),
+    ("endurance", 150),
+    ("tenacite", 250),
+    ("cauchemar", 500),
     ("naufrage", float("inf")),
 )
 
@@ -115,6 +115,7 @@ def build_route(route: Route) -> dict[str, Any]:
         "status": raw["status"],
         "doubts": raw.get("doubts", {"fr": [], "en": []}),
         "legend": raw["legend"],
+        "radar": sorted(route.zones),
         "rows": raw["rows"],
         "landmarks": raw.get("landmarks", []),
         "community_resets": raw.get("community_resets", []),

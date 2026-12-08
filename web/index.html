@@ -63,6 +63,8 @@
           <li><i class="sw sw-ring"></i><span data-i18n="leg_ring"></span></li>
           <li><i class="sw sw-safe"></i><span data-i18n="leg_safe"></span></li>
         </ul>
+        <p class="hint"><span id="map-hint"></span> <button type="button" id="map-reset" hidden data-i18n="map_reset"></button></p>
+        <p class="hint note" id="map-note" hidden></p>
       </div>
 
       <aside class="sheet" id="sheet"></aside>
@@ -71,8 +73,12 @@
     <section class="block" id="plan-block">
       <h2 data-i18n="plan_title"></h2>
       <ol class="cards steps" id="steps"></ol>
-      <h2 class="sub" data-i18n="risk_title"></h2>
-      <ul class="cards risks" id="risks"></ul>
+    </section>
+
+    <section class="block">
+      <h2 data-i18n="exp_title"></h2>
+      <p class="prose" data-i18n="exp_intro"></p>
+      <ul class="cards" id="explain"></ul>
     </section>
 
     <section class="block">

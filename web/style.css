@@ -109,6 +109,13 @@ select:focus-visible, #search:focus-visible, button:focus-visible, a:focus-visib
 .sw-ring { border: 2px solid var(--ambre); }
 .sw-safe { background: var(--herbe); box-shadow: inset 0 0 0 4px var(--herbe), inset 0 0 0 6px var(--phosphore); }
 
+.hint { margin: 10px 4px 0; font-size: .82rem; color: var(--ecran-txt); }
+.hint button { border: 1px solid var(--ambre); background: transparent; color: var(--ambre); border-radius: 999px; padding: 3px 10px; font: .62rem var(--pixel); text-transform: uppercase; cursor: pointer; margin-left: 6px; }
+.hint.note { color: var(--ambre); }
+.hint.warn { color: var(--corail); }
+#map [data-xy] { cursor: pointer; }
+#map [data-xy]:hover { stroke: var(--cyan); stroke-width: 2; }
+
 .sheet { background: var(--papier); color: var(--encre); border-radius: 14px; padding: 16px; }
 .sheet-head { display: grid; grid-template-columns: 72px 1fr; gap: 10px; align-items: center; }
 .sheet-head .sprite { width: 72px; height: 72px; }
@@ -127,6 +134,8 @@ select:focus-visible, #search:focus-visible, button:focus-visible, a:focus-visib
 .figures dt { font-size: .9rem; color: var(--gris); }
 .figures dd { margin: 0; font: 600 1.15rem var(--display); white-space: nowrap; }
 .figures dd small { font: .62rem var(--pixel); color: var(--gris); margin-left: 4px; }
+.figures .led { display: inline-block; margin-right: 8px; vertical-align: baseline; }
+.card-tag { line-height: 1.3; }
 
 .block { padding: 44px 0 0; }
 .sub { margin-top: 40px; }

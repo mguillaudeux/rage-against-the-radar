@@ -78,3 +78,29 @@ test("les lieux sont triés par ordre alphabétique, la route 2 avant la route 1
   assert.ok(names.findIndex((n) => n.startsWith("Route 2 ")) < names.findIndex((n) => n.startsWith("Route 10 ")));
   assert.ok(names.findIndex((n) => n.startsWith("Route 22 ")) < names.findIndex((n) => n.startsWith("Village")));
 });
+
+test("le calcul du navigateur retrouve celui de Python sur chaque plan publié", async () => {
+  const { evaluateStart } = await import("../js/logic.js");
+  let checked = 0;
+  for (const route of data.routes) for (const p of route.pokemon) for (const mode of ["capture", "ko"]) {
+    const ref = p.best[mode];
+    const got = evaluateStart({ route, zone: p.best.zone, safe: ref.safe, start: ref.start, rate: p.best.rate, mode, mechanics: data.mechanics });
+    assert.equal(got.targets.length, ref.targets.length, route.id);
+    for (const k of ["reach_goal", "hit_rate", "start_risk", "entry_success", "shiny_radar"]) {
+      assert.ok(Math.abs(got[k] - ref[k]) < 2e-4, `${route.id} ${p.fr} ${mode} ${k} ${got[k]} ${ref[k]}`);
+    }
+    assert.ok(Math.abs(got.resets - ref.resets) < 0.06, `${route.id} resets`);
+    assert.equal(got.grade, ref.grade, route.id);
+    checked++;
+  }
+  assert.ok(checked > 400);
+});
+
+test("une case hors de la zone ne donne pas de plan, une case sans cible le dit", async () => {
+  const { evaluateStart } = await import("../js/logic.js");
+  const route = data.routes.find((r) => r.id === "route-11-herbe");
+  const p = route.pokemon[0];
+  const base = { route, zone: p.best.zone, safe: p.best.capture.safe, rate: p.best.rate, mode: "capture", mechanics: data.mechanics };
+  assert.equal(evaluateStart({ ...base, start: [0, 0] }), null);
+  assert.equal(evaluateStart({ ...base, start: [4, 15] }).none, true);
+});
