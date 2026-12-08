@@ -1,0 +1,65 @@
+{
+  "id": "route-15",
+  "name": {"fr": "Route 15 · Chemin Brun", "en": "Route 15 · Brun Way"},
+  "status": "a-verifier",
+  "source": "Grille relevée par Morgan sur une capture de carte (29 px par case), décor indicatif.",
+  "doubts": {
+    "fr": [
+      "La bande du bas fait-elle bien 8 cases de large ?",
+      "Le couloir fait-il 4 cases de large à côté du massif, puis 2 cases au-dessus ?",
+      "La rangée juste sous le massif est-elle bien de l'herbe ?",
+      "Les fleurs rouges ne sont pas encore relevées case par case : elles sont dessinées pour le repère, pas comptées dans les anneaux."
+    ],
+    "en": [
+      "Is the bottom strip really 8 tiles wide?",
+      "Is the corridor 4 tiles wide next to the thicket, then 2 tiles above it?",
+      "Is the row right below the thicket really tall grass?",
+      "The red flowers are not mapped tile by tile yet: they are drawn as a landmark, not counted in the rings."
+    ]
+  },
+  "legend": {
+    "h": "herbe",
+    "f": "fleurs-rouges",
+    "b": "massif",
+    "#": "cloture",
+    "p": "chemin"
+  },
+  "landmarks": [
+    {"xy": [7.5, 11], "fr": "massif", "en": "thicket"},
+    {"xy": [7.5, 3], "fr": "fleurs rouges", "en": "red flowers"}
+  ],
+  "rows": [
+    "pphh........",
+    "pphh........",
+    "pphh........",
+    "pphh........",
+    "pphh########",
+    "pphh#ffffff#",
+    "pphh#ffffff#",
+    "pphh#ffffff#",
+    "pphh#ffffff#",
+    "pphhhh######",
+    "pphhhhbbbb..",
+    "pphhhhbbbb..",
+    "pphhhhbbbb..",
+    "pphhhhhhhhpp",
+    "pphhhhhhhhpp",
+    "pphhhhhhhppp",
+    "ppphhhhhpppp",
+    "pppphhhhpppp",
+    "pppppppppppp"
+  ],
+  "zones": {
+    "h": {
+      "encounters": [
+        {"dex": 262, "fr": "Grahyèna", "en": "Mightyena", "rate": 30, "versions": ["x"]},
+        {"dex": 510, "fr": "Léopardus", "en": "Liepard", "rate": 30, "versions": ["y"]},
+        {"dex": 451, "fr": "Rapion", "en": "Skorupi", "rate": 20, "versions": ["x", "y"]},
+        {"dex": 590, "fr": "Trompignon", "en": "Foongus", "rate": 20, "versions": ["x", "y"]},
+        {"dex": 505, "fr": "Miradar", "en": "Watchog", "rate": 10, "versions": ["x", "y"]},
+        {"dex": 624, "fr": "Scalpion", "en": "Pawniard", "rate": 10, "versions": ["x", "y"]},
+        {"dex": 707, "fr": "Trousselin", "en": "Klefki", "rate": 10, "versions": ["x", "y"]}
+      ]
+    }
+  }
+}
