@@ -90,6 +90,13 @@ select:focus-visible, #search:focus-visible, button:focus-visible, a:focus-visib
 .toggle button { color: var(--coque-txt); flex: 1; }
 .toggle button[aria-pressed="true"] { background: var(--coque-txt); color: var(--coque-dk); }
 
+.rules { border-top: 1px solid rgb(255 255 255 / .18); padding-top: 14px; }
+.rules h3 { margin: 0 0 8px; font: .68rem var(--pixel); letter-spacing: .06em; text-transform: uppercase; color: var(--ambre); }
+.rules ol { margin: 0; padding-left: 1.5em; font-size: .86rem; line-height: 1.4; }
+.rules li { margin-bottom: 5px; }
+.rules li::marker { font: .62rem var(--pixel); color: var(--ambre); }
+.myth { margin: 10px 0 0; font-size: .78rem; opacity: .75; }
+
 .screen { background: var(--ecran); border-radius: 14px; padding: 12px; color: var(--ecran-txt); min-width: 0; }
 .screen-head { display: flex; justify-content: space-between; gap: 10px; font: .68rem var(--pixel); letter-spacing: .05em; text-transform: uppercase; padding: 2px 4px 10px; }
 .status { color: var(--ambre); text-align: right; }
@@ -145,8 +152,11 @@ footer { padding-top: 48px; padding-bottom: 40px; color: var(--gris); font-size:
 @media (max-width: 1080px) {
   .device { grid-template-columns: 1fr 1fr; }
   .controls { grid-column: 1 / -1; grid-template-columns: repeat(3, 1fr); align-items: end; }
+  .rules { grid-column: 1 / -1; }
+  .rules ol { columns: 2; column-gap: 28px; }
 }
 @media (max-width: 720px) {
   .device { grid-template-columns: 1fr; padding: 12px; }
   .controls { grid-template-columns: 1fr; }
+  .rules ol { columns: 1; }
 }

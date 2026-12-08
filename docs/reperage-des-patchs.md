@@ -56,3 +56,11 @@ Donc : **il faut au moins 7 cases dans les deux sens.** Une longue bande de 3 à
 4. **Route 18**, les deux carrés de l'ouest : lequel fait au moins 7 x 7 ?
 5. **Route 15**, bloc du centre : contient-il un rectangle de 7 x 7 ? Sinon le L reste le meilleur.
 6. **Routes 2, 3, 4, 10, 14, 19, 20, 21** : y a-t-il un patch d'au moins 7 x 7 ? Si non, la route est classée Naufragé d'office.
+
+## Grilles estimées à confirmer (8 décembre 2026)
+
+Trois patchs passent la barre des 7 x 7 sur la carte. Les cases marquées « ? » sont à confirmer en jeu, en notation d'échiquier (colonne en lettre, rangée en chiffre) : [route 16](reperage/grille-estimee-route-16.png), [route 5](reperage/grille-estimee-route-5.png), [route 18](reperage/grille-estimee-route-18.png).
+
+- Route 15, bloc du centre : relu à 8 x 4 environ. Il ne bat pas le L du sud-est.
+- Route 18, second carré : 6 de large. Écarté.
+- Route 6 : aucune source ne confirme le radar dans les herbes très hautes de X / Y. En 4e génération, elles ne bougent pas ; dans le code décompilé, un attribut de terrain est exclu du tirage. À tester en 30 secondes sur place.

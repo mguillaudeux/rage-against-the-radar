@@ -181,6 +181,9 @@ function render() {
   for (const b of document.querySelectorAll("[data-lang]")) b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
   for (const b of document.querySelectorAll("[data-mode]")) b.setAttribute("aria-pressed", String(b.dataset.mode === state.mode));
 
+  const rules = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+  $("rules").replaceChildren(...rules.map((r) =>
+    node("li", { textContent: t(lang, `rule_${r}`, { ...vars, steps: m.recharge_steps }) })));
   const { route, pokemon, plan } = current();
   state.dex = pokemon.dex;
   $("route").replaceChildren(...state.data.routes.map((r) =>
