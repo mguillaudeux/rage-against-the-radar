@@ -38,3 +38,9 @@ export const gradeLevel = (grade) => GRADE_ORDER.indexOf(grade) + 1;
 export function ringBox(start, ring) {
   return { x: start[0] - ring, y: start[1] - ring, size: 2 * ring + 1 };
 }
+
+// Lieux par ordre alphabétique, « Route 2 » avant « Route 10 ».
+export function sortRoutes(routes, lang) {
+  const collator = new Intl.Collator(lang, { numeric: true, sensitivity: "base" });
+  return [...routes].sort((a, b) => collator.compare(a.name[lang], b.name[lang]));
+}

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { STRINGS, t } from "../js/i18n.js";
-import { filterPokemon, gradeLevel, GRADE_ORDER, oneIn, pct, ringBox } from "../js/logic.js";
+import { filterPokemon, gradeLevel, GRADE_ORDER, oneIn, pct, ringBox, sortRoutes } from "../js/logic.js";
 
 const data = JSON.parse(readFileSync(new URL("../data/routes.json", import.meta.url), "utf8"));
 
@@ -70,4 +70,11 @@ test("les cibles sont toutes à 4 cases de R, sur de l'herbe", () => {
       assert.equal(route.rows[target.xy[1]][target.xy[0]], p.best.zone);
     }
   }
+});
+
+test("les lieux sont triés par ordre alphabétique, la route 2 avant la route 10", () => {
+  const names = sortRoutes(data.routes, "fr").map((r) => r.name.fr);
+  assert.equal(names[0], "Baie Azur · hautes herbes");
+  assert.ok(names.findIndex((n) => n.startsWith("Route 2 ")) < names.findIndex((n) => n.startsWith("Route 10 ")));
+  assert.ok(names.findIndex((n) => n.startsWith("Route 22 ")) < names.findIndex((n) => n.startsWith("Village")));
 });

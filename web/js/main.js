@@ -1,5 +1,5 @@
 import { STRINGS, t } from "./i18n.js";
-import { filterPokemon, gradeLevel, GRADE_ORDER, num, oneIn, pct, spriteUrl } from "./logic.js";
+import { filterPokemon, gradeLevel, GRADE_ORDER, num, oneIn, pct, sortRoutes, spriteUrl } from "./logic.js";
 import { drawMap } from "./map.js";
 
 const $ = (id) => document.getElementById(id);
@@ -203,7 +203,7 @@ function render() {
     node("li", { textContent: t(lang, `rule_${r}`, { ...vars, steps: m.recharge_steps }) })));
   const { route, pokemon, plan } = current();
   state.key = pokemon.key;
-  $("route").replaceChildren(...state.data.routes.map((r) =>
+  $("route").replaceChildren(...sortRoutes(state.data.routes, lang).map((r) =>
     node("option", { value: r.id, textContent: r.name[lang], selected: r.id === route.id })));
   $("search").value = pokemon[lang];
   $("screen-title").textContent = route.name[lang];
@@ -219,8 +219,8 @@ function render() {
 async function main() {
   state.lang = initialLang();
   state.data = await (await fetch("data/routes.json")).json();
-  state.route = state.data.routes[0].id;
-  state.key = state.data.routes[0].pokemon[0].key;
+  state.route = sortRoutes(state.data.routes, state.lang)[0].id;
+  state.key = null;
 
   for (const b of document.querySelectorAll("[data-lang]")) {
     b.addEventListener("click", () => {
