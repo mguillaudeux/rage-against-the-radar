@@ -1,0 +1,129 @@
+{
+ "id": "route-18-fleurs-rouges",
+ "order": 22,
+ "name": {
+  "fr": "Route 18 · Chemin des Gorges · fleurs rouges",
+  "en": "Route 18 · red flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   4,
+   6,
+   4
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "f": "fleurs-rouges"
+ },
+ "landmarks": [],
+ "rows": [
+  "..............",
+  "..............",
+  ".....fffff....",
+  ".....fffff....",
+  ".....ffffff...",
+  "...fffffffff..",
+  "...fffffffff..",
+  "...fffffffff..",
+  "..............",
+  "..............",
+  "..............",
+  ".....ffffff...",
+  "..fffffffff...",
+  "..fffffffff...",
+  "..fffffffff...",
+  "..fffffffff...",
+  "..............",
+  ".............."
+ ],
+ "zones": {
+  "f": {
+   "encounters": [
+    {
+     "dex": 28,
+     "fr": "Sablaireau",
+     "en": "Sandslash",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 75,
+     "fr": "Gravalanch",
+     "en": "Graveler",
+     "rate": 15,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 305,
+     "fr": "Galegon",
+     "en": "Lairon",
+     "rate": 30,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 247,
+     "fr": "Ymphect",
+     "en": "Pupitar",
+     "rate": 30,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 324,
+     "fr": "Chartor",
+     "en": "Torkoal",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 533,
+     "fr": "Ouvrifier",
+     "en": "Gurdurr",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 631,
+     "fr": "Aflamanoir",
+     "en": "Heatmor",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 632,
+     "fr": "Fermite",
+     "en": "Durant",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "route-22-fleurs-jaunes",
+ "order": 6,
+ "name": {
+  "fr": "Route 22 · Chemin Détour · fleurs jaunes",
+  "en": "Route 22 · yellow flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   11,
+   7,
+   12
+  ],
+  [
+   12,
+   6,
+   12
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "j": "fleurs-jaunes"
+ },
+ "landmarks": [],
+ "rows": [
+  ".....................",
+  ".....................",
+  "..jjjjjjjjjjjj.......",
+  "..jjjjjjjjjjjj.......",
+  "..jjjjjjjjjjjj.......",
+  "..jjjjjjjjjjjj.......",
+  "........jjjjjj.......",
+  "........jjjjjjjjjjj..",
+  "..........jjjjjjjjj..",
+  "..........jjjjjjjjj..",
+  "..........jjjjjjjjj..",
+  "..........jjjjjjjjj..",
+  ".....................",
+  "....................."
+ ],
+ "zones": {
+  "j": {
+   "encounters": [
+    {
+     "dex": 54,
+     "fr": "Psykokwak",
+     "en": "Psyduck",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 83,
+     "fr": "Canarticho",
+     "en": "Farfetch’d",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 184,
+     "fr": "Azumarill",
+     "en": "Azumarill",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 206,
+     "fr": "Insolourdo",
+     "en": "Dunsparce",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 400,
+     "fr": "Castorno",
+     "en": "Bibarel",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 447,
+     "fr": "Riolu",
+     "en": "Riolu",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 660,
+     "fr": "Excavarenne",
+     "en": "Diggersby",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 667,
+     "fr": "Hélionceau",
+     "en": "Litleo",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "id": "route-7-fleurs-violettes",
+ "order": 2,
+ "name": {
+  "fr": "Route 7 · Chemin des Berges · fleurs violettes et jaunes",
+  "en": "Route 7 · purple and yellow flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   24,
+   7,
+   17
+  ]
+ ],
+ "doubts": {
+  "fr": [
+   "Fleurs violettes et jaunes ont la même table, à la couleur de Flabébé près."
+  ],
+  "en": [
+   "Purple and yellow flowers share one table, apart from Flabébé's colour."
+  ]
+ },
+ "legend": {
+  "v": "fleurs-violettes"
+ },
+ "landmarks": [],
+ "rows": [
+  "................................",
+  "................................",
+  "...........vvvvvvvvvvvvvvvvvvv..",
+  "...........vvvvvvvvvvvvvvvvvvv..",
+  "...........vvvvvvvvvvvvvvvvvvv..",
+  ".vvvvvvvvvvvvvvvvvvvvvvvvvvvvv..",
+  ".vvvvvvvvvvvvvvvvvvvvvvvvvvvvv..",
+  ".vvvvvvvvvvvvvvvvvvvvvvvvvvvvv..",
+  "..................vvvvvvvvvvvv..",
+  "................................",
+  "................................"
+ ],
+ "zones": {
+  "v": {
+   "encounters": [
+    {
+     "dex": 669,
+     "fr": "Flabébé",
+     "en": "Flabébé",
+     "rate": 35,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 235,
+     "fr": "Queulorior",
+     "en": "Smeargle",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 313,
+     "fr": "Muciole",
+     "en": "Volbeat",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 314,
+     "fr": "Lumivole",
+     "en": "Illumise",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 315,
+     "fr": "Rosélia",
+     "en": "Roselia",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 580,
+     "fr": "Couaneton",
+     "en": "Ducklett",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 684,
+     "fr": "Sucroquin",
+     "en": "Swirlix",
+     "rate": 10,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 682,
+     "fr": "Fluvetin",
+     "en": "Spritzee",
+     "rate": 10,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 453,
+     "fr": "Cradopaud",
+     "en": "Croagunk",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

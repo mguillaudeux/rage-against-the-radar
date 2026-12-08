@@ -1,0 +1,167 @@
+{
+ "id": "foret-de-neuvartault-herbe-a",
+ "order": 9,
+ "name": {
+  "fr": "Forêt de Neuvartault · hautes herbes · A",
+  "en": "Santalune Forest · tall grass · A"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   10,
+   17
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "...........",
+  "...........",
+  "..hhh......",
+  "..hhh......",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhhhhhh..",
+  "..hhh......",
+  "..hh.......",
+  "..hh.......",
+  "..hh......."
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 10,
+     "fr": "Chenipan",
+     "en": "Caterpie",
+     "rate": 10,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 10,
+     "fr": "Chenipan",
+     "en": "Caterpie",
+     "rate": 20,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 11,
+     "fr": "Chrysacier",
+     "en": "Metapod",
+     "rate": 4,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 13,
+     "fr": "Aspicot",
+     "en": "Weedle",
+     "rate": 20,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 13,
+     "fr": "Aspicot",
+     "en": "Weedle",
+     "rate": 10,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 14,
+     "fr": "Coconfort",
+     "en": "Kakuna",
+     "rate": 4,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 25,
+     "fr": "Pikachu",
+     "en": "Pikachu",
+     "rate": 6,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 511,
+     "fr": "Feuillajou",
+     "en": "Pansage",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 513,
+     "fr": "Flamajou",
+     "en": "Pansear",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 515,
+     "fr": "Flotajou",
+     "en": "Panpour",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 661,
+     "fr": "Passerouge",
+     "en": "Fletchling",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 664,
+     "fr": "Lépidonille",
+     "en": "Scatterbug",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

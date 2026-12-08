@@ -4,7 +4,7 @@
 
 **Où lancer le Poké Radar, quelles cases viser, et ce que tu risques vraiment.** Un guide de shasse pour Pokémon X et Y : tu choisis une route et un Pokémon, le site te donne la case de lancement, les cibles, les chances d'aller jusqu'à 40 et un ruban de difficulté. Tout est calculé à partir du désassemblage du radar publié par Anubis en 2025, pas des légendes de forum.
 
-> **État** : une seule route pour l'instant, la route 15, sur une grille encore à vérifier en jeu. Les autres routes de Kalos arrivent dès que leurs grilles sont relevées case par case.
+> **État** : 28 patchs sur 20 lieux (17 routes, la Forêt de Neuvartault, la Baie Azur et le Village Pokémon). Les grilles viennent d'une analyse communautaire, recoupée avec nos propres relevés ; nous ne les avons pas vérifiées en jeu une par une.
 
 ## Le plan de chaîne
 
@@ -12,7 +12,7 @@
 
 La question : *je suis sur cette route, je veux ce Pokémon, je me mets où ?* La réponse tient en une carte : **R** (d'où lancer le radar), les cibles numérotées (les seules herbes où entrer depuis R), l'anneau 4 en pointillé, et les cases « sûres » pour la suite. La fiche de droite donne les chances d'aller à 40, le nombre de relances à prévoir et le ruban.
 
-Exemple, Scalpion sur la route 15 : 6 cibles depuis R, 72 % de chances d'aller à 40 en capturant, 41 % en mettant K.O., et environ 245 relances à prévoir. Ruban Cauchemar.
+Exemple, Scalpion sur la route 15 : 5 cibles depuis R, 72 % de chances d'aller à 40 en capturant, 41 % en mettant K.O., et environ 288 relances à prévoir. Ruban Cauchemar.
 
 ![La même page en anglais](docs/captures/01-plan-bureau-en.png)
 
@@ -36,7 +36,7 @@ Le modèle complet et ses hypothèses : [`src/ratr/radar.py`](src/ratr/radar.py)
 
 ![Les cinq rubans](docs/captures/05-rubans-fr.png)
 
-La difficulté d'une chaîne compte les relances manuelles (50 pas chacune) à prévoir pour décrocher un 40, échecs compris. Cinq paliers, cinq rubans. Les seuils sont un choix éditorial, écrits dans [`src/ratr/build.py`](src/ratr/build.py). Pour entrer au Hall of Fame : une [issue « Hall of Fame »](https://github.com/mguillaudeux/rage-against-the-radar/issues/new?template=hall-of-fame.yml) avec une preuve ([marche à suivre](docs/hall-of-fame.md)).
+La difficulté d'une chaîne compte les relances manuelles (50 pas chacune) à prévoir pour décrocher un 40, échecs compris. Cinq paliers, cinq rubans. Les seuils sont un choix éditorial, écrits dans [`src/ratr/build.py`](src/ratr/build.py).
 
 ## Sur mobile
 
@@ -44,11 +44,13 @@ La difficulté d'une chaîne compte les relances manuelles (50 pas chacune) à p
 
 ## Les limites, franchement
 
-- **La grille de la route 15 vient d'une capture**, pas d'un relevé en jeu. Une case d'écart change le plan. Les points à compter sur place sont listés sur le site.
-- **Les fleurs rouges ne sont pas encore relevées** : elles ne comptent ni comme cibles ni dans les anneaux.
+- **Les grilles viennent d'un document communautaire** (voir « Les données »). Elles couvrent la zone autour des cases de lancement qu'il recommande, pas toute la route.
+- **Recoupement** : notre moteur retrouve le même nombre de cibles sûres que le document sur 23 de ses 42 cases de lancement ; sur les autres, le document compte comme sûres des cases de bord que nous écartons. Aux deux bouts, les classements concordent (Baie Azur, Village Pokémon et route 5 en tête ; routes 3, 4 et 11 en queue).
+- **Fleurs de deux couleurs** (routes 4 et 7) : elles ne sont pas distinguées case par case. Sur la route 15, la table des fleurs rouges n'est pas saisie.
 - **Les coins d'anneau pèsent double** dans le modèle : c'est une lecture du code décompilé, pas une mesure en jeu.
 - **La règle de jeu est la plus sûre, pas la plus rapide** : anneau 4 uniquement, sinon relance.
 - Le chemin à pied, les talents de tête (Magnépiège, Statik) et les rencontres hors radar ne sont pas modélisés.
+- Route 6 (herbes très hautes), marais de la route 14 : absents, comme dans le document communautaire.
 
 ## Les données
 
@@ -57,7 +59,7 @@ La difficulté d'une chaîne compte les relances manuelles (50 pas chacune) à p
 | Mécaniques du radar | [Désassemblage d'Anubis](https://gist.github.com/Lusamine/d30e1313b0d9391a15a0315110bfcbc1), d'après wwwwwwzx ; [Serebii](https://www.serebii.net/xy/pokeradar.shtml) | Citées et liées |
 | Rencontres par route, noms français | [Poképédia](https://www.pokepedia.fr/) | CC BY-NC-SA 3.0, valable aussi pour `data/routes/` |
 | Sprites | [PokeAPI/sprites](https://github.com/PokeAPI/sprites) | Chargés à l'affichage, jamais copiés ici |
-| Grilles des routes | Relevés à la main, [`data/routes/`](data/routes/) | Cartes redessinées, rien n'est extrait du jeu |
+| Grilles des patchs | [« Pokémon X and Y Poké Radar Route Analysis »](https://docs.google.com/document/d/1UzGIwIWpLV3426tmnSopMav8ezsJFMwNZDdAYdpqBEM/pub), document communautaire (auteur non indiqué sur la page) | Recopiées case par case dans [`data/sources/`](data/sources/), créditées ; cartes redessinées, rien n'est extrait du jeu |
 
 Le détail, source par source : [SOURCES.md](SOURCES.md).
 
@@ -71,11 +73,12 @@ just check    # ruff + mypy
 just serve    # http://localhost:8000
 ```
 
-Ajouter une route : un fichier `data/routes/<route>.json` (la grille se dessine en caractères, une ligne par rangée), puis `just build test`.
+Les fichiers `data/routes/*.json` sont produits par `uv run python scripts/import_grilles.py` à partir de `data/sources/analyse-communautaire-grilles.txt` (la grille se dessine en caractères, une ligne par rangée) et des tables Poképédia saisies dans ce script. Le script a besoin de `data/raw/pokemon_species_names.csv` (PokeAPI) pour les noms anglais.
 
 ## Crédits
 
 - Recherche sur le radar : wwwwwwzx (2018), Anubis / Lusamine (2025), SirToastyToes.
+- Grilles et cases de lancement de référence : l'auteur de « Pokémon X and Y Poké Radar Route Analysis ».
 - Rencontres et noms français : Poképédia (CC BY-NC-SA 3.0).
 - Polices (SIL OFL) : Chakra Petch, Silkscreen, Instrument Sans.
 - Direction artistique : [« Phosphore bocager »](docs/da/philosophie-phosphore-bocager.md), cousine de terrain de celle de Synthédex.
@@ -85,4 +88,4 @@ Ajouter une route : un fichier `data/routes/<route>.json` (la grille se dessine 
 
 ## English
 
-**Where to use the Poké Radar, which tiles to aim for, and what you are really risking.** A shiny-hunting guide for Pokémon X and Y: pick a route and a Pokémon, and the site gives you the tile to stand on, the targets, your odds of reaching a chain of 40 and a difficulty ribbon. Everything is computed from the radar disassembly published by Anubis in 2025. Only Route 15 is available for now, on a grid still to be checked in game. Site: [mguillaudeux.github.io/rage-against-the-radar](https://mguillaudeux.github.io/rage-against-the-radar/) (French and English). Run `just setup build test serve`. Pokémon © Nintendo / Creatures / GAME FREAK; this is a non-commercial fan project.
+**Where to use the Poké Radar, which tiles to aim for, and what you are really risking.** A shiny-hunting guide for Pokémon X and Y: pick a route and a Pokémon, and the site gives you the tile to stand on, the targets, your odds of reaching a chain of 40 and a difficulty ribbon. Everything is computed from the radar disassembly published by Anubis in 2025. It covers 28 patches across 20 locations, with grids taken from a community analysis document. Site: [mguillaudeux.github.io/rage-against-the-radar](https://mguillaudeux.github.io/rage-against-the-radar/) (French and English). Run `just setup build test serve`. Pokémon © Nintendo / Creatures / GAME FREAK; this is a non-commercial fan project.

@@ -1,0 +1,112 @@
+{
+ "id": "route-20-fleurs-rouges",
+ "order": 5,
+ "name": {
+  "fr": "Route 20 · Bois du Dédale · fleurs rouges",
+  "en": "Route 20 · red flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   8,
+   17
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "f": "fleurs-rouges"
+ },
+ "landmarks": [],
+ "rows": [
+  "...............",
+  "...............",
+  "..fffffffff....",
+  "..fffffffff....",
+  "..fffffffff....",
+  "..fffffffff....",
+  "..ffffffff.....",
+  "....ffffff.....",
+  ".....fffffff...",
+  ".....ffffffff..",
+  ".....fff..fff..",
+  ".....fff..fff..",
+  ".....ffffffff..",
+  ".....ffffffff..",
+  "......fffffff..",
+  ".......fffff...",
+  "........fff....",
+  "...............",
+  "..............."
+ ],
+ "zones": {
+  "f": {
+   "encounters": [
+    {
+     "dex": 39,
+     "fr": "Rondoudou",
+     "en": "Jigglypuff",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 164,
+     "fr": "Noarfang",
+     "en": "Noctowl",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 571,
+     "fr": "Zoroark",
+     "en": "Zoroark",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 575,
+     "fr": "Mesmérella",
+     "en": "Gothorita",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 591,
+     "fr": "Gaulet",
+     "en": "Amoonguss",
+     "rate": 25,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 709,
+     "fr": "Desséliande",
+     "en": "Trevenant",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "route-4-fleurs-jaunes-a",
+ "order": 26,
+ "name": {
+  "fr": "Route 4 · Route Fleurie · fleurs rouges et jaunes · A",
+  "en": "Route 4 · red and yellow flowers · A"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   3,
+   3,
+   0
+  ]
+ ],
+ "doubts": {
+  "fr": [
+   "Fleurs rouges et jaunes ne sont pas distinguées case par case : les taux affichés sont ceux des fleurs jaunes."
+  ],
+  "en": [
+   "Red and yellow flowers are not told apart tile by tile: the rates shown are the yellow-flower ones."
+  ]
+ },
+ "legend": {
+  "j": "fleurs-jaunes"
+ },
+ "landmarks": [],
+ "rows": [
+  "................",
+  "................",
+  "..jjj.jjjj.jjj..",
+  "..jjj.jjjj.jjj..",
+  "..jjj......jjj..",
+  "..jjjjjjjjjjjj..",
+  "..jjjjjjjjjjjj..",
+  "................",
+  "................"
+ ],
+ "zones": {
+  "j": {
+   "encounters": [
+    {
+     "dex": 415,
+     "fr": "Apitrini",
+     "en": "Combee",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 669,
+     "fr": "Flabébé",
+     "en": "Flabébé",
+     "rate": 35,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 165,
+     "fr": "Coxy",
+     "en": "Ledyba",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 300,
+     "fr": "Skitty",
+     "en": "Skitty",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 406,
+     "fr": "Rozbouton",
+     "en": "Budew",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 280,
+     "fr": "Tarsal",
+     "en": "Ralts",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

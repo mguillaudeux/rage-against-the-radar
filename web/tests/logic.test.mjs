@@ -32,7 +32,7 @@ test("mêmes variables dans les deux langues", () => {
 });
 
 test("la recherche ignore les accents et trouve aussi le nom anglais", () => {
-  const list = data.routes[0].pokemon;
+  const list = data.routes.find((r) => r.id === "route-15-herbe").pokemon;
   assert.deepEqual(filterPokemon(list, "grahyena", "fr").map((p) => p.en), ["Mightyena"]);
   assert.deepEqual(filterPokemon(list, "pawn", "fr").map((p) => p.fr), ["Scalpion"]);
   assert.equal(filterPokemon(list, "", "en").length, list.length);
@@ -52,6 +52,13 @@ test("chaque palier publié a son ruban, et chaque plan un palier connu", () => 
   for (const route of data.routes) for (const p of route.pokemon) {
     for (const mode of ["capture", "ko"]) assert.ok(gradeLevel(p.best[mode].grade) > 0);
   }
+});
+
+test("un Pokémon dont le taux change selon la version apparaît deux fois, avec des clés distinctes", () => {
+  const forest = data.routes.find((r) => r.id === "foret-de-neuvartault-herbe-a").pokemon;
+  const chenipan = forest.filter((p) => p.fr === "Chenipan");
+  assert.deepEqual(chenipan.map((p) => p.versions.join("")).sort(), ["x", "y"]);
+  assert.equal(new Set(forest.map((p) => p.key)).size, forest.length);
 });
 
 test("les cibles sont toutes à 4 cases de R, sur de l'herbe", () => {

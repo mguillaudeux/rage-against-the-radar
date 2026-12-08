@@ -1,0 +1,160 @@
+{
+ "id": "route-11-herbe",
+ "order": 25,
+ "name": {
+  "fr": "Route 11 · Chemin Miroir · hautes herbes",
+  "en": "Route 11 · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   4,
+   8,
+   2
+  ],
+  [
+   5,
+   12,
+   2
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "...........",
+  "...........",
+  "......hh...",
+  "....hhhh...",
+  "....hhh....",
+  "....hhh....",
+  "....hhhh...",
+  "...hhhhh...",
+  "...hhhh....",
+  "...hhhh....",
+  "...hhh.....",
+  "....hhh....",
+  "....hhh....",
+  "....hhh....",
+  "....hh.....",
+  "....h......",
+  "...........",
+  "..........."
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 30,
+     "fr": "Nidorina",
+     "en": "Nidorina",
+     "rate": 5,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 30,
+     "fr": "Nidorina",
+     "en": "Nidorina",
+     "rate": 10,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 33,
+     "fr": "Nidorino",
+     "en": "Nidorino",
+     "rate": 10,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 33,
+     "fr": "Nidorino",
+     "en": "Nidorino",
+     "rate": 5,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 297,
+     "fr": "Hariyama",
+     "en": "Hariyama",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 397,
+     "fr": "Étourvol",
+     "en": "Staravia",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 433,
+     "fr": "Korillon",
+     "en": "Chingling",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 434,
+     "fr": "Moufouette",
+     "en": "Stunky",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 539,
+     "fr": "Karaclée",
+     "en": "Sawk",
+     "rate": 20,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 538,
+     "fr": "Judokrak",
+     "en": "Throh",
+     "rate": 20,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 702,
+     "fr": "Dedenne",
+     "en": "Dedenne",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

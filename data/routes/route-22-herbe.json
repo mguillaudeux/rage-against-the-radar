@@ -1,0 +1,129 @@
+{
+ "id": "route-22-herbe",
+ "order": 18,
+ "name": {
+  "fr": "Route 22 · Chemin Détour · hautes herbes",
+  "en": "Route 22 · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   4,
+   7,
+   5
+  ],
+  [
+   8,
+   3,
+   6
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "............",
+  "............",
+  ".hhhhhhhhh..",
+  "...hhhhhhh..",
+  "...hhhhhhh..",
+  "...hhhhh....",
+  "...hhhh.....",
+  "...hhhh.....",
+  "...hhhh.....",
+  "............",
+  "............"
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 54,
+     "fr": "Psykokwak",
+     "en": "Psyduck",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 83,
+     "fr": "Canarticho",
+     "en": "Farfetch’d",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 206,
+     "fr": "Insolourdo",
+     "en": "Dunsparce",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 298,
+     "fr": "Azurill",
+     "en": "Azurill",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 399,
+     "fr": "Keunotor",
+     "en": "Bidoof",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 447,
+     "fr": "Riolu",
+     "en": "Riolu",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 659,
+     "fr": "Sapereau",
+     "en": "Bunnelby",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 667,
+     "fr": "Hélionceau",
+     "en": "Litleo",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

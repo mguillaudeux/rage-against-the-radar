@@ -12,7 +12,7 @@ export function filterPokemon(list, query, lang) {
   const q = normalize(query);
   return list
     .filter((p) => !q || normalize(p.fr).includes(q) || normalize(p.en).includes(q))
-    .sort((a, b) => a[lang].localeCompare(b[lang], lang));
+    .sort((a, b) => a[lang].localeCompare(b[lang], lang) || a.key.localeCompare(b.key));
 }
 
 export function pct(value, lang, digits = 0) {

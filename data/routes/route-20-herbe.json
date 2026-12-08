@@ -1,0 +1,113 @@
+{
+ "id": "route-20-herbe",
+ "order": 11,
+ "name": {
+  "fr": "Route 20 · Bois du Dédale · hautes herbes",
+  "en": "Route 20 · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   9,
+   17
+  ],
+  [
+   7,
+   10,
+   12
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "...............",
+  "...............",
+  ".....hhhhh.....",
+  "...hhhhhhhhh...",
+  "...hhhhhhhhh...",
+  "..hhhhhhhhhhh..",
+  "..hhhh...hhhh..",
+  "..hhhh...hhhh..",
+  "..hhhh...hhhh..",
+  "..hhhhhhhhhhh..",
+  "...hhhhhhhhh...",
+  "...hhhhhhhhh...",
+  ".....hhhhh.....",
+  "...............",
+  "..............."
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 39,
+     "fr": "Rondoudou",
+     "en": "Jigglypuff",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 164,
+     "fr": "Noarfang",
+     "en": "Noctowl",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 571,
+     "fr": "Zoroark",
+     "en": "Zoroark",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 575,
+     "fr": "Mesmérella",
+     "en": "Gothorita",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 591,
+     "fr": "Gaulet",
+     "en": "Amoonguss",
+     "rate": 25,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 709,
+     "fr": "Desséliande",
+     "en": "Trevenant",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

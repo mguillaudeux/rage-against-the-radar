@@ -31,9 +31,12 @@ Chaque source, ce qu'elle apporte, ses conditions, et le crédit affiché sur le
 
 ## Les grilles
 
-| Route | Origine | État |
-| --- | --- | --- |
-| Route 15, hautes herbes | Relevé de Morgan sur une capture de carte (environ 29 px par case), décor indicatif | À vérifier en jeu : voir `doubts` dans `data/routes/route-15.json` |
+| Source | Ce qu'elle apporte | Conditions | Crédit affiché |
+| --- | --- | --- | --- |
+| [« Pokémon X and Y Poké Radar Route Analysis »](https://docs.google.com/document/d/1UzGIwIWpLV3426tmnSopMav8ezsJFMwNZDdAYdpqBEM/pub), document Google publié, auteur non indiqué sur la page (cité comme recherche d'expert sur [PokéBase](https://pokemondb.net/pokebase/418929/what-are-the-top-10-largest-patches-of-grass-flowers-in-xy)) | Pour 28 patchs : la grille des cases d'herbe ou de fleurs autour des cases de lancement recommandées, ces cases, et le nombre de cibles sûres | Pas de licence indiquée. Nous recopions les grilles (des faits de jeu) case par case dans `data/sources/analyse-communautaire-grilles.txt`, sans reprendre ses images ni ses textes | Pied de page du site, README |
+| Cartes du guide officiel (Poképédia, reprises de Bulbapedia) et rendus de [The Routepedia](https://theroutepedia.com/pokemon-x) | Recoupement de nos premiers relevés : routes 5, 15 et 16 concordent avec le document à une case près | Consultées, jamais copiées | — |
+
+Recoupement chiffré : sur les 42 cases de lancement du document, notre moteur retrouve le même nombre de cibles sûres pour 23. Sur les autres, le document compte comme sûres des cases de bord que notre règle (les 8 voisines en herbe) écarte.
 
 Les cartes du site sont redessinées case par case. Aucune image, aucun logo, aucune donnée brute n'est extraite du jeu.
 

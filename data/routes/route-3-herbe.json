@@ -1,0 +1,124 @@
+{
+ "id": "route-3-herbe",
+ "order": 24,
+ "name": {
+  "fr": "Route 3 · Chemin Ouvert · hautes herbes",
+  "en": "Route 3 · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   5,
+   7,
+   3
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  ".........",
+  ".........",
+  "..hhhhh..",
+  "..hhhhh..",
+  "..hhhhh..",
+  "..hhhhh..",
+  "..hhhhh..",
+  "..hhhhh..",
+  "...hhhh..",
+  ".........",
+  "........."
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 399,
+     "fr": "Keunotor",
+     "en": "Bidoof",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 659,
+     "fr": "Sapereau",
+     "en": "Bunnelby",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 661,
+     "fr": "Passerouge",
+     "en": "Fletchling",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 16,
+     "fr": "Roucool",
+     "en": "Pidgey",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 298,
+     "fr": "Azurill",
+     "en": "Azurill",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 412,
+     "fr": "Cheniti",
+     "en": "Burmy",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 25,
+     "fr": "Pikachu",
+     "en": "Pikachu",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 206,
+     "fr": "Insolourdo",
+     "en": "Dunsparce",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

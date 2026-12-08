@@ -1,0 +1,112 @@
+{
+ "id": "route-2-herbe",
+ "order": 7,
+ "name": {
+  "fr": "Route 2 · Chemin Progrès · hautes herbes",
+  "en": "Route 2 · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   5,
+   7,
+   11
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  ".............",
+  ".............",
+  "..hhhhhhhhh..",
+  "..hhhhhhhhh..",
+  "..hhhhhhhhh..",
+  "..hhhhhhhhh..",
+  "..hhhhhhhhh..",
+  "...hhhhhhhh..",
+  "...hhhhhhhh..",
+  ".............",
+  "............."
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 659,
+     "fr": "Sapereau",
+     "en": "Bunnelby",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 661,
+     "fr": "Passerouge",
+     "en": "Fletchling",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 664,
+     "fr": "Lépidonille",
+     "en": "Scatterbug",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 263,
+     "fr": "Zigzaton",
+     "en": "Zigzagoon",
+     "rate": 15,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 16,
+     "fr": "Roucool",
+     "en": "Pidgey",
+     "rate": 14,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 13,
+     "fr": "Aspicot",
+     "en": "Weedle",
+     "rate": 11,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 10,
+     "fr": "Chenipan",
+     "en": "Caterpie",
+     "rate": 11,
+     "versions": [
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "id": "route-21-fleurs-violettes",
+ "order": 13,
+ "name": {
+  "fr": "Route 21 · Chemin Final · fleurs violettes",
+  "en": "Route 21 · purple flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   7,
+   8
+  ],
+  [
+   4,
+   5,
+   10
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "v": "fleurs-violettes"
+ },
+ "landmarks": [],
+ "rows": [
+  "............",
+  "............",
+  "..vvvvvvvv..",
+  "..vvvvvvvv..",
+  "..vvvvvvvv..",
+  "..vvvvvvvv..",
+  "..vvvvvvvv..",
+  "......vvvv..",
+  ".....vvvvv..",
+  "..vvvvvvvv..",
+  "..vvvvvvvv..",
+  "............",
+  "............"
+ ],
+ "zones": {
+  "v": {
+   "encounters": [
+    {
+     "dex": 123,
+     "fr": "Insécateur",
+     "en": "Scyther",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 217,
+     "fr": "Ursaring",
+     "en": "Ursaring",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 327,
+     "fr": "Spinda",
+     "en": "Spinda",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 334,
+     "fr": "Altaria",
+     "en": "Altaria",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 419,
+     "fr": "Mustéflott",
+     "en": "Floatzel",
+     "rate": 40,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

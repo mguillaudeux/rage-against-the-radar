@@ -1,0 +1,133 @@
+{
+ "id": "route-14-herbe",
+ "order": 12,
+ "name": {
+  "fr": "Route 14 · Laie Romant-sous-Bois · hautes herbes",
+  "en": "Route 14 · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   13,
+   7,
+   9
+  ],
+  [
+   17,
+   7,
+   9
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "......................",
+  "......................",
+  "............hhhhh.....",
+  "............hhhhh.....",
+  "............hhhhhhhh..",
+  "............hhhhhhhh..",
+  "............hhhhhhhh..",
+  "...........hhhhhhhhh..",
+  "...........hhhhhhhhh..",
+  "...........hhh........",
+  "...hhhhhhhhhhh........",
+  "..hhhhhhhhhhhh........",
+  "..hhhhh..hhhh.........",
+  "......................",
+  "......................"
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 70,
+     "fr": "Boustiflor",
+     "en": "Weepinbell",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 93,
+     "fr": "Spectrum",
+     "en": "Haunter",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 195,
+     "fr": "Maraiste",
+     "en": "Quagsire",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 451,
+     "fr": "Rapion",
+     "en": "Skorupi",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 455,
+     "fr": "Vortente",
+     "en": "Carnivine",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 588,
+     "fr": "Carabing",
+     "en": "Karrablast",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 616,
+     "fr": "Escargaume",
+     "en": "Shelmet",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 704,
+     "fr": "Mucuscule",
+     "en": "Goomy",
+     "rate": 15,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

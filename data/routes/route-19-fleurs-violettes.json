@@ -1,0 +1,132 @@
+{
+ "id": "route-19-fleurs-violettes",
+ "order": 19,
+ "name": {
+  "fr": "Route 19 · Chemin du Val · fleurs violettes",
+  "en": "Route 19 · purple flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   3,
+   5
+  ],
+  [
+   4,
+   6,
+   4
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "v": "fleurs-violettes"
+ },
+ "landmarks": [],
+ "rows": [
+  "....................",
+  "....................",
+  "..vvvvvvvvv..vv.....",
+  "..vvvvvvvvvvvvv.....",
+  "..vvvvvvvvvvvvv.....",
+  "..vvvvvvvvvvvvv....v",
+  "..vvvv.............v",
+  "..vvvv............vv",
+  ".....v............vv",
+  ".....vvvvvvv..vvvvvv",
+  "......vvvvv.v.vvvvv.",
+  "......vvvv..vv..vv..",
+  "......vvv..vvvvvvv..",
+  "..........vvvvvv...."
+ ],
+ "zones": {
+  "v": {
+   "encounters": [
+    {
+     "dex": 452,
+     "fr": "Drascore",
+     "en": "Drapion",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 70,
+     "fr": "Boustiflor",
+     "en": "Weepinbell",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 195,
+     "fr": "Maraiste",
+     "en": "Quagsire",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 588,
+     "fr": "Carabing",
+     "en": "Karrablast",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 616,
+     "fr": "Escargaume",
+     "en": "Shelmet",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 705,
+     "fr": "Colimucus",
+     "en": "Sliggoo",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 93,
+     "fr": "Spectrum",
+     "en": "Haunter",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 455,
+     "fr": "Vortente",
+     "en": "Carnivine",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

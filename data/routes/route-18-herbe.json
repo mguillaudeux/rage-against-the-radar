@@ -1,0 +1,123 @@
+{
+ "id": "route-18-herbe",
+ "order": 23,
+ "name": {
+  "fr": "Route 18 · Chemin des Gorges · hautes herbes",
+  "en": "Route 18 · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   9,
+   6,
+   4
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "..............",
+  "....hh........",
+  "....hh........",
+  "...hhh........",
+  "..hhhhhhhhhh..",
+  "..hhhhhhhhhh..",
+  "....hhhhhhhh..",
+  "....hhhhhhhh..",
+  ".....hh.......",
+  ".....hh.......",
+  ".....hh.......",
+  ".............."
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 28,
+     "fr": "Sablaireau",
+     "en": "Sandslash",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 75,
+     "fr": "Gravalanch",
+     "en": "Graveler",
+     "rate": 15,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 305,
+     "fr": "Galegon",
+     "en": "Lairon",
+     "rate": 10,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 247,
+     "fr": "Ymphect",
+     "en": "Pupitar",
+     "rate": 10,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 324,
+     "fr": "Chartor",
+     "en": "Torkoal",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 533,
+     "fr": "Ouvrifier",
+     "en": "Gurdurr",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 631,
+     "fr": "Aflamanoir",
+     "en": "Heatmor",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 632,
+     "fr": "Fermite",
+     "en": "Durant",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

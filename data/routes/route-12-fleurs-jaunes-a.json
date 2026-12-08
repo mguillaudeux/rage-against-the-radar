@@ -1,0 +1,128 @@
+{
+ "id": "route-12-fleurs-jaunes-a",
+ "order": 15,
+ "name": {
+  "fr": "Route 12 · Chemin Fourrage · fleurs jaunes · A",
+  "en": "Route 12 · yellow flowers · A"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   7,
+   6
+  ],
+  [
+   4,
+   4,
+   7
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "j": "fleurs-jaunes"
+ },
+ "landmarks": [],
+ "rows": [
+  "............",
+  "............",
+  "..jjjjjjj...",
+  "..jjjjjjjj..",
+  "..jjjjjjjj..",
+  "..jjjjjjjj..",
+  ".....jjjjj..",
+  ".....jjjjj..",
+  ".....jjjjj..",
+  ".....jjjjj..",
+  "............",
+  "............"
+ ],
+ "zones": {
+  "j": {
+   "encounters": [
+    {
+     "dex": 79,
+     "fr": "Ramoloss",
+     "en": "Slowpoke",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 102,
+     "fr": "Noeunoeuf",
+     "en": "Exeggcute",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 128,
+     "fr": "Tauros",
+     "en": "Tauros",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 241,
+     "fr": "Écrémeuh",
+     "en": "Miltank",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 127,
+     "fr": "Scarabrute",
+     "en": "Pinsir",
+     "rate": 5,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 214,
+     "fr": "Scarhino",
+     "en": "Heracross",
+     "rate": 5,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 417,
+     "fr": "Pachirisu",
+     "en": "Pachirisu",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 441,
+     "fr": "Pijako",
+     "en": "Chatot",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

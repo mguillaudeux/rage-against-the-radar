@@ -30,6 +30,10 @@ class Route:
     def grass(self) -> frozenset[Tile]:
         return frozenset(t for t, s in self.tiles.items() if s in self.zones)
 
+    @property
+    def order(self) -> int:
+        return int(self.raw.get("order", 0))
+
     def zone_tiles(self, symbol: str) -> frozenset[Tile]:
         return frozenset(t for t, s in self.tiles.items() if s == symbol)
 
@@ -54,7 +58,7 @@ def load_route(path: Path) -> Route:
             Encounter(e["dex"], e["fr"], e["en"], e["rate"], tuple(e["versions"]))
             for e in zone["encounters"]
         )
-        for version in ("x", "y"):
+        for version in ("x", "y") if table else ():
             total = sum(e.rate for e in table if version in e.versions)
             if total != 100:
                 raise ValueError(f"{path.name} : zone {symbol}, version {version} : {total} %")
@@ -63,4 +67,4 @@ def load_route(path: Path) -> Route:
 
 
 def load_routes(folder: Path) -> list[Route]:
-    return [load_route(p) for p in sorted(folder.glob("*.json"))]
+    return sorted((load_route(p) for p in folder.glob("*.json")), key=lambda r: r.order)

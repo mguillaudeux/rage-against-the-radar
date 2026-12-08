@@ -1,0 +1,124 @@
+{
+ "id": "village-pokemon-fleurs-jaunes",
+ "order": 3,
+ "name": {
+  "fr": "Village Pokémon · fleurs jaunes",
+  "en": "Pokémon Village · yellow flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   11,
+   13,
+   31
+  ],
+  [
+   8,
+   10,
+   32
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "j": "fleurs-jaunes"
+ },
+ "landmarks": [],
+ "rows": [
+  "........jjjjjjj.jjjjjjj....",
+  "........jjjjjj...jjjjj.....",
+  ".......jjjjjjjj.jjjjjj.....",
+  ".....jjjjjjjjjjjjjjj.......",
+  ".....jjjj..jjjjjjjjj.......",
+  "...jjjjjj..jjjjjjjjjjj.....",
+  "...jjjjjjjjjjjjjjjjjjjj...j",
+  ".jjjjjjjjjjjjjjjjjjjjjjjjjj",
+  ".jjjjj.jjjjjjjjjjj...jjjjjj",
+  ".jjjj...jjjjjjjjj.....jjjjj",
+  ".jjjjj.jjjjjjjjj.......jjjj",
+  ".jjjjjjjjjjjjjjj.......jjjj",
+  ".jjjjjjjjjjjjjjj.......jjj.",
+  "..jjjjjjjjjjjjjjj.....jjjj.",
+  "...jjjjjjjjjjjjjjj...jjjjjj",
+  "...j..jjjjjjjjjjjjjjjjjjjjj",
+  "...j..jjjjjjjjjjjjjjjjj.jjj",
+  "...jjjjjjjjjjjjjjjjjjj...jj",
+  "..jjjjjjj..jjjj...jjjjj.jjj",
+  ".jjjjjjjj..jjj.....jjjjjjjj",
+  ".jjjjjjjj.jjjjj...jjjjjjj..",
+  "..jjjjjj...jjjjjjjj..jjj...",
+  "....jjjjj.jjjjjjjjj..jjj...",
+  "....jjjjjjjjjjjjjjjjjjjj...",
+  "......jjjjjjjjjjjjjjjjjjj..",
+  "......jjjjjjjjjjjjj........"
+ ],
+ "zones": {
+  "j": {
+   "encounters": [
+    {
+     "dex": 39,
+     "fr": "Rondoudou",
+     "en": "Jigglypuff",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 132,
+     "fr": "Métamorph",
+     "en": "Ditto",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 164,
+     "fr": "Noarfang",
+     "en": "Noctowl",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 571,
+     "fr": "Zoroark",
+     "en": "Zoroark",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 575,
+     "fr": "Mesmérella",
+     "en": "Gothorita",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 591,
+     "fr": "Gaulet",
+     "en": "Amoonguss",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

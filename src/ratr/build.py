@@ -84,19 +84,24 @@ def _mode(route: Route, zone: str, rate: int, captured: bool) -> dict[str, Any] 
 
 
 def build_route(route: Route) -> dict[str, Any]:
-    pokemon: dict[int, dict[str, Any]] = {}
+    pokemon: dict[str, dict[str, Any]] = {}
+    cache: dict[tuple[str, int], dict[str, Any]] = {}
     for zone, table in route.zones.items():
         for enc in table:
-            modes = {
-                name: _mode(route, zone, enc.rate, captured)
-                for name, captured in (("capture", True), ("ko", False))
-            }
+            if (zone, enc.rate) not in cache:  # le plan ne dépend que de la zone et du taux
+                cache[(zone, enc.rate)] = {
+                    name: _mode(route, zone, enc.rate, captured)
+                    for name, captured in (("capture", True), ("ko", False))
+                }
+            modes = cache[(zone, enc.rate)]
             if modes["capture"] is None or modes["ko"] is None:
                 continue
             entry: dict[str, Any] = {"zone": zone, "rate": enc.rate, **modes}
-            known = pokemon.get(enc.dex)
+            key = f"{enc.dex}-{''.join(enc.versions)}"
+            known = pokemon.get(key)
             if known is None or entry["capture"]["effort"] < known["best"]["capture"]["effort"]:
-                pokemon[enc.dex] = {
+                pokemon[key] = {
+                    "key": key,
                     "dex": enc.dex,
                     "fr": enc.fr,
                     "en": enc.en,
@@ -112,7 +117,8 @@ def build_route(route: Route) -> dict[str, Any]:
         "legend": raw["legend"],
         "rows": raw["rows"],
         "landmarks": raw.get("landmarks", []),
-        "pokemon": sorted(pokemon.values(), key=lambda p: p["dex"]),
+        "community_resets": raw.get("community_resets", []),
+        "pokemon": sorted(pokemon.values(), key=lambda p: (p["dex"], p["key"])),
     }
 
 
@@ -150,8 +156,7 @@ def mechanics() -> dict[str, Any]:
 
 def build(data: Path, out: Path) -> dict[str, Any]:
     routes = [build_route(r) for r in load_routes(data / "routes")]
-    hall = json.loads((data / "hall-of-fame.json").read_text(encoding="utf-8"))
-    payload = {"mechanics": mechanics(), "routes": routes, "hall": hall}
+    payload = {"mechanics": mechanics(), "routes": routes}
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return payload

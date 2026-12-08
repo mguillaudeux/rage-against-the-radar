@@ -23,10 +23,11 @@ function tile(g, kind, x, y, vertical = false) {
     for (const dx of [9, 16, 23]) {
       el("path", { d: `M${px + dx} ${py + 22}v-9`, stroke: css("phosphore"), "stroke-width": 1.6, "stroke-linecap": "round", opacity: 0.55 }, g);
     }
-  } else if (kind === "fleurs-rouges") {
-    el("rect", { x: px + 1, y: py + 1, width: T - 2, height: T - 2, rx: 3, fill: css("grille") }, g);
-    el("circle", { cx: px + 11, cy: py + 12, r: 2.6, fill: css("corail"), opacity: 0.8 }, g);
-    el("circle", { cx: px + 21, cy: py + 20, r: 2.6, fill: css("corail"), opacity: 0.8 }, g);
+  } else if (kind.startsWith("fleurs-")) {
+    const petal = { "fleurs-rouges": css("corail"), "fleurs-jaunes": css("ambre"), "fleurs-violettes": "#b79cf0" }[kind];
+    el("rect", { x: px + 1, y: py + 1, width: T - 2, height: T - 2, rx: 3, fill: css("herbe") }, g);
+    el("circle", { cx: px + 11, cy: py + 13, r: 2.6, fill: petal, opacity: 0.85 }, g);
+    el("circle", { cx: px + 21, cy: py + 21, r: 2.6, fill: petal, opacity: 0.85 }, g);
   } else if (kind === "massif") {
     el("rect", { x: px + 1, y: py + 1, width: T - 2, height: T - 2, rx: 9, fill: "#0b1c1d", stroke: css("grille") }, g);
   } else if (kind === "cloture") {

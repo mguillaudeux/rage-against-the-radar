@@ -1,0 +1,132 @@
+{
+ "id": "route-15-herbe",
+ "order": 17,
+ "name": {
+  "fr": "Route 15 · Chemin Brun · hautes herbes",
+  "en": "Route 15 · Brun Way · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   12,
+   6
+  ],
+  [
+   4,
+   8,
+   7
+  ]
+ ],
+ "doubts": {
+  "fr": [
+   "Le bloc du haut est fait de fleurs rouges : il compte pour les anneaux, mais sa table n'est pas encore saisie."
+  ],
+  "en": [
+   "The top block is red flowers: it counts for the rings, but its table is not entered yet."
+  ]
+ },
+ "legend": {
+  "h": "herbe",
+  "f": "fleurs-rouges"
+ },
+ "landmarks": [],
+ "rows": [
+  "............",
+  "............",
+  ".....fffff..",
+  "..hh.fffff..",
+  "..hh.ffff...",
+  "..hh.ffff...",
+  "..hh........",
+  "..hhhh......",
+  "..hhhh......",
+  "..hhhh......",
+  "..hhhh......",
+  "..hhhhhhhh..",
+  "..hhhhhhhh..",
+  "...hhhhhh...",
+  "...hhhhh....",
+  "....hhhh....",
+  "............",
+  "............"
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 262,
+     "fr": "Grahyèna",
+     "en": "Mightyena",
+     "rate": 30,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 510,
+     "fr": "Léopardus",
+     "en": "Liepard",
+     "rate": 30,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 451,
+     "fr": "Rapion",
+     "en": "Skorupi",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 590,
+     "fr": "Trompignon",
+     "en": "Foongus",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 505,
+     "fr": "Miradar",
+     "en": "Watchog",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 624,
+     "fr": "Scalpion",
+     "en": "Pawniard",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 707,
+     "fr": "Trousselin",
+     "en": "Klefki",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  },
+  "f": {
+   "encounters": []
+  }
+ }
+}

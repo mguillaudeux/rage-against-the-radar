@@ -1,0 +1,135 @@
+{
+ "id": "route-5-fleurs-violettes",
+ "order": 0,
+ "name": {
+  "fr": "Route 5 · Chemin du Versant · fleurs violettes",
+  "en": "Route 5 · purple flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   7,
+   20
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "v": "fleurs-violettes"
+ },
+ "landmarks": [],
+ "rows": [
+  "................",
+  "................",
+  "..vvvvvvvvvvvv..",
+  "..vvvvvvvvvvvv..",
+  "..vvvvvvvvvvvv..",
+  "..vvvvvvvvvvvv..",
+  "..vvvvvvvvvv....",
+  "..vvvvvvvvvv....",
+  "..vvvvvvvvvv....",
+  "..vvvvvvvvvv....",
+  "..vvvvvvvvvv....",
+  "..vvvvvvvvvv....",
+  "................",
+  "................"
+ ],
+ "zones": {
+  "v": {
+   "encounters": [
+    {
+     "dex": 672,
+     "fr": "Cabriolaine",
+     "en": "Skiddo",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 674,
+     "fr": "Pandespiègle",
+     "en": "Pancham",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 84,
+     "fr": "Doduo",
+     "en": "Doduo",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 316,
+     "fr": "Gloupti",
+     "en": "Gulpin",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 659,
+     "fr": "Sapereau",
+     "en": "Bunnelby",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 676,
+     "fr": "Couafarel",
+     "en": "Furfrou",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 63,
+     "fr": "Abra",
+     "en": "Abra",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 311,
+     "fr": "Posipi",
+     "en": "Plusle",
+     "rate": 5,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 312,
+     "fr": "Négapi",
+     "en": "Minun",
+     "rate": 5,
+     "versions": [
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

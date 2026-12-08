@@ -1,0 +1,101 @@
+{
+ "id": "baie-azur-herbe",
+ "order": 4,
+ "name": {
+  "fr": "Baie Azur · hautes herbes",
+  "en": "Azure Bay · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   17,
+   32
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "...............",
+  "...............",
+  "..hhh..........",
+  "..hhh..........",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhh.hhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhh.hhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhhhhhhhhh..",
+  "..hhhh.hhhhhh..",
+  "hhhhhhhhhhhhh..",
+  "hhhhhhhhhhhhh..",
+  "hhhhhhhhhhhhh..",
+  "...hhhhhhhhhh..",
+  "...hhhhhhh.....",
+  "...hhhhhhh.....",
+  ".......hhh.....",
+  "...............",
+  "..............."
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 79,
+     "fr": "Ramoloss",
+     "en": "Slowpoke",
+     "rate": 40,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 102,
+     "fr": "Noeunoeuf",
+     "en": "Exeggcute",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 441,
+     "fr": "Pijako",
+     "en": "Chatot",
+     "rate": 35,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 686,
+     "fr": "Sepiatop",
+     "en": "Inkay",
+     "rate": 15,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

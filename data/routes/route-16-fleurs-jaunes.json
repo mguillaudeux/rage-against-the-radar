@@ -1,0 +1,112 @@
+{
+ "id": "route-16-fleurs-jaunes",
+ "order": 8,
+ "name": {
+  "fr": "Route 16 · Chemin Tristesse · fleurs jaunes",
+  "en": "Route 16 · yellow flowers"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   10,
+   12
+  ],
+  [
+   7,
+   6,
+   14
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "j": "fleurs-jaunes"
+ },
+ "landmarks": [],
+ "rows": [
+  "..............",
+  "..........jj..",
+  "..........jj..",
+  "..jjj...jjjj..",
+  "..jjj...jjjj..",
+  "..jjj...jjjj..",
+  "..jjjjjjjjjj..",
+  "..jjjjjjjjjj..",
+  "..jjjjjjjjjj..",
+  "..jjjjjjjjjj..",
+  "..jjjjjjjjjj..",
+  "..jjjjjjjjjj..",
+  "..............",
+  ".............."
+ ],
+ "zones": {
+  "j": {
+   "encounters": [
+    {
+     "dex": 70,
+     "fr": "Boustiflor",
+     "en": "Weepinbell",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 419,
+     "fr": "Mustéflott",
+     "en": "Floatzel",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 451,
+     "fr": "Rapion",
+     "en": "Skorupi",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 590,
+     "fr": "Trompignon",
+     "en": "Foongus",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 707,
+     "fr": "Trousselin",
+     "en": "Klefki",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 708,
+     "fr": "Brocélôme",
+     "en": "Phantump",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

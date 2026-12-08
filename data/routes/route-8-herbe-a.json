@@ -1,0 +1,130 @@
+{
+ "id": "route-8-herbe-a",
+ "order": 20,
+ "name": {
+  "fr": "Route 8 · Falaise Muraille · hautes herbes · A",
+  "en": "Route 8 · tall grass · A"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   4,
+   8,
+   6
+  ],
+  [
+   4,
+   9,
+   7
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "............",
+  "............",
+  ".....hhh....",
+  ".....hhh....",
+  ".....hhhhh..",
+  ".......hhh..",
+  ".......hhh..",
+  "..hhhhhhhh..",
+  "..hhhhhhhh..",
+  "..hhhhhhhh..",
+  "..hhhhhhhh..",
+  "..hhhhhhhh..",
+  "............",
+  "............"
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 325,
+     "fr": "Spoink",
+     "en": "Spoink",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 335,
+     "fr": "Mangriff",
+     "en": "Zangoose",
+     "rate": 15,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 336,
+     "fr": "Séviper",
+     "en": "Seviper",
+     "rate": 15,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 359,
+     "fr": "Absol",
+     "en": "Absol",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 371,
+     "fr": "Draby",
+     "en": "Bagon",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 425,
+     "fr": "Baudrive",
+     "en": "Drifloon",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 619,
+     "fr": "Kungfouine",
+     "en": "Mienfoo",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 686,
+     "fr": "Sepiatop",
+     "en": "Inkay",
+     "rate": 15,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

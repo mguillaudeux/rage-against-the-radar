@@ -1,0 +1,139 @@
+{
+ "id": "route-10-herbe",
+ "order": 14,
+ "name": {
+  "fr": "Route 10 · Route Menhir · hautes herbes",
+  "en": "Route 10 · tall grass"
+ },
+ "status": "communaute",
+ "source": "POKEMON X AND Y POKE RADAR ROUTE ANALYSIS (document communautaire)",
+ "community_resets": [
+  [
+   7,
+   15,
+   11
+  ],
+  [
+   3,
+   15,
+   10
+  ]
+ ],
+ "doubts": {
+  "fr": [],
+  "en": []
+ },
+ "legend": {
+  "h": "herbe"
+ },
+ "landmarks": [],
+ "rows": [
+  "...hhhh..h.hhhhhhh..",
+  "...h....hh...hhh....",
+  "...hhhh.h..hhhhhhhh.",
+  "...hhhh......hhhhhh.",
+  "..hhhhh......hhhhh..",
+  "..hh.........hhh....",
+  "..hhhhh.....hhhh....",
+  "..hhhhh.....hhhhh...",
+  "..hhhh......hhhhhh..",
+  "..hh...h.....hh.....",
+  "..hhhhhh............",
+  "..hhhhhh............",
+  "..hhhhhhh...........",
+  "..hh...hhh..........",
+  "..hhhhhhhhhhhh...hhh",
+  "..hhhhhhhhhhhhh..hhh",
+  "..hhhhhhhhhhhhhhhhhh",
+  "..hh...hhh...h.....h",
+  "..hhhhhhhhhhh....hhh",
+  "....................",
+  "...hhhhhhhh.......hh",
+  "...h...h...........h",
+  "...hhhh............."
+ ],
+ "zones": {
+  "h": {
+   "encounters": [
+    {
+     "dex": 133,
+     "fr": "Évoli",
+     "en": "Eevee",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 209,
+     "fr": "Snubbull",
+     "en": "Snubbull",
+     "rate": 10,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 228,
+     "fr": "Malosse",
+     "en": "Houndour",
+     "rate": 10,
+     "versions": [
+      "x"
+     ]
+    },
+    {
+     "dex": 309,
+     "fr": "Dynavolt",
+     "en": "Electrike",
+     "rate": 10,
+     "versions": [
+      "y"
+     ]
+    },
+    {
+     "dex": 561,
+     "fr": "Cryptéro",
+     "en": "Sigilyph",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 587,
+     "fr": "Emolga",
+     "en": "Emolga",
+     "rate": 5,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 622,
+     "fr": "Gringolem",
+     "en": "Golett",
+     "rate": 30,
+     "versions": [
+      "x",
+      "y"
+     ]
+    },
+    {
+     "dex": 701,
+     "fr": "Brutalibré",
+     "en": "Hawlucha",
+     "rate": 20,
+     "versions": [
+      "x",
+      "y"
+     ]
+    }
+   ]
+  }
+ }
+}

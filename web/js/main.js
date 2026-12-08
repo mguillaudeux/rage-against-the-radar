@@ -3,7 +3,7 @@ import { filterPokemon, gradeLevel, GRADE_ORDER, num, oneIn, pct, spriteUrl } fr
 import { drawMap } from "./map.js";
 
 const $ = (id) => document.getElementById(id);
-const state = { lang: "fr", route: null, dex: null, mode: "capture", data: null };
+const state = { lang: "fr", route: null, key: null, mode: "capture", data: null };
 
 function initialLang() {
   const asked = new URLSearchParams(location.search).get("lang");
@@ -32,7 +32,7 @@ function sprite(p) {
 
 function current() {
   const route = state.data.routes.find((r) => r.id === state.route);
-  const pokemon = route.pokemon.find((p) => p.dex === state.dex) ?? route.pokemon[0];
+  const pokemon = route.pokemon.find((p) => p.key === state.key) ?? route.pokemon[0];
   return { route, pokemon, plan: pokemon.best[state.mode] };
 }
 
@@ -41,7 +41,7 @@ function renderResults(open, query = "") {
   const list = $("results");
   const found = filterPokemon(route.pokemon, query, state.lang);
   list.replaceChildren(...(found.length ? found.map((p) => {
-    const li = node("li", { role: "option", id: `opt-${p.dex}` }, [
+    const li = node("li", { role: "option", id: `opt-${p.key}` }, [
       sprite(p),
       node("span", {}, [
         node("span", { className: "pk-name", textContent: p[state.lang] }),
@@ -49,16 +49,16 @@ function renderResults(open, query = "") {
       ]),
       versions(p),
     ]);
-    li.setAttribute("aria-selected", String(p.dex === state.dex));
-    li.addEventListener("mousedown", (e) => { e.preventDefault(); choose(p.dex); });
+    li.setAttribute("aria-selected", String(p.key === state.key));
+    li.addEventListener("mousedown", (e) => { e.preventDefault(); choose(p.key); });
     return li;
   }) : [node("li", { className: "none", textContent: t(state.lang, "search_none") })]));
   list.hidden = !open;
   $("search").setAttribute("aria-expanded", String(open));
 }
 
-function choose(dex) {
-  state.dex = dex;
+function choose(key) {
+  state.key = key;
   $("search").blur();
   render();
 }
@@ -144,7 +144,11 @@ function renderPlan() {
     card({ tone: worst ? "bad" : "ok", title: t(lang, "risk_targets_t"), fig: worst ? pct(worst, lang, 1) : none, text: t(lang, worst ? "risk_targets" : "risk_targets_zero") }),
     card({ tone: "ok", title: t(lang, "risk_decoy_t"), fig: t(lang, "risk_decoy_fig"), text: t(lang, "risk_decoy", vars) }),
   ];
-  if (route.status !== "verifiee") {
+  if (route.status === "communaute" && route.doubts[lang].length) {
+    risks.push(card({ tone: "warn", title: t(lang, "note_t"), text: route.doubts[lang].join(" ") }));
+    risks.at(-1).classList.add("check");
+  }
+  if (route.status === "a-verifier") {
     const check = card({ tone: "warn", title: t(lang, "risk_grid_t"), text: t(lang, "risk_grid") });
     check.classList.add("check");
     check.append(node("ul", {}, route.doubts[lang].map((d) => node("li", { textContent: d }))));
@@ -182,10 +186,6 @@ function renderMechanics() {
     item.dataset.grade = g.id;
     return item;
   }));
-  const hall = state.data.hall;
-  $("hall").replaceChildren(hall.length
-    ? node("ul", {}, hall.map((h) => node("li", { textContent: `${h.name} · ${h.pokemon[lang]} · ${h.chain}` })))
-    : node("p", { className: "empty", textContent: t(lang, "hall_empty") }));
 }
 
 function render() {
@@ -202,12 +202,12 @@ function render() {
   $("rules").replaceChildren(...rules.map((r) =>
     node("li", { textContent: t(lang, `rule_${r}`, { ...vars, steps: m.recharge_steps }) })));
   const { route, pokemon, plan } = current();
-  state.dex = pokemon.dex;
+  state.key = pokemon.key;
   $("route").replaceChildren(...state.data.routes.map((r) =>
     node("option", { value: r.id, textContent: r.name[lang], selected: r.id === route.id })));
   $("search").value = pokemon[lang];
   $("screen-title").textContent = route.name[lang];
-  $("screen-status").textContent = t(lang, route.status === "verifiee" ? "status_ok" : "status_check");
+  $("screen-status").textContent = t(lang, { verifiee: "status_ok", communaute: "status_community" }[route.status] ?? "status_check");
   const svg = drawMap($("map"), route, plan, lang);
   svg.setAttribute("aria-label", `${route.name[lang]} — ${pokemon[lang]}`);
   renderResults(false);
@@ -220,7 +220,7 @@ async function main() {
   state.lang = initialLang();
   state.data = await (await fetch("data/routes.json")).json();
   state.route = state.data.routes[0].id;
-  state.dex = state.data.routes[0].pokemon[0].dex;
+  state.key = state.data.routes[0].pokemon[0].key;
 
   for (const b of document.querySelectorAll("[data-lang]")) {
     b.addEventListener("click", () => {
@@ -232,14 +232,14 @@ async function main() {
   for (const b of document.querySelectorAll("[data-mode]")) {
     b.addEventListener("click", () => { state.mode = b.dataset.mode; render(); });
   }
-  $("route").addEventListener("change", (e) => { state.route = e.target.value; state.dex = null; render(); });
+  $("route").addEventListener("change", (e) => { state.route = e.target.value; state.key = null; render(); });
   const search = $("search");
   search.addEventListener("focus", () => { search.select(); renderResults(true); });
   search.addEventListener("input", () => renderResults(true, search.value));
   search.addEventListener("blur", () => { search.value = current().pokemon[state.lang]; renderResults(false); });
   search.addEventListener("keydown", (e) => {
     const first = filterPokemon(current().route.pokemon, search.value, state.lang)[0];
-    if (e.key === "Enter" && first) choose(first.dex);
+    if (e.key === "Enter" && first) choose(first.key);
     if (e.key === "Escape") search.blur();
   });
   render();
