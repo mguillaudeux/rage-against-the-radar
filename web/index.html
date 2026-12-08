@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rage Against the Radar</title>
+  <meta name="description" content="Poké Radar, Pokémon X et Y : où lancer le radar, quelles cases viser, et ce que tu risques.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">RATR</span>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr">FR</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="kicker" data-i18n="kicker"></p>
+      <h1>Rage Against<br>the Radar</h1>
+      <p class="lead" data-i18n="lead"></p>
+    </section>
+
+    <section class="device" aria-labelledby="device-title">
+      <div class="controls">
+        <h2 id="device-title" class="sr" data-i18n="device_title"></h2>
+        <label class="field">
+          <span data-i18n="ctl_route"></span>
+          <select id="route"></select>
+        </label>
+        <div class="field combo">
+          <label for="search" data-i18n="ctl_pokemon"></label>
+          <input id="search" type="text" role="combobox" autocomplete="off" spellcheck="false"
+                 aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+          <ul id="results" role="listbox" hidden></ul>
+        </div>
+        <div class="field">
+          <span data-i18n="ctl_mode"></span>
+          <div class="toggle" role="group">
+            <button type="button" data-mode="capture" data-i18n="mode_capture"></button>
+            <button type="button" data-mode="ko" data-i18n="mode_ko"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-head">
+          <span id="screen-title"></span>
+          <span id="screen-status" class="status"></span>
+        </div>
+        <div id="map"></div>
+        <ul class="legend">
+          <li><i class="sw sw-start"></i><span data-i18n="leg_start"></span></li>
+          <li><i class="sw sw-target"></i><span data-i18n="leg_target"></span></li>
+          <li><i class="sw sw-ring"></i><span data-i18n="leg_ring"></span></li>
+          <li><i class="sw sw-safe"></i><span data-i18n="leg_safe"></span></li>
+        </ul>
+      </div>
+
+      <aside class="sheet" id="sheet"></aside>
+    </section>
+
+    <section class="block" id="plan-block">
+      <h2 data-i18n="plan_title"></h2>
+      <ol class="steps" id="steps"></ol>
+      <h3 data-i18n="risk_title"></h3>
+      <ul class="risks" id="risks"></ul>
+    </section>
+
+    <section class="block">
+      <p class="kicker" data-i18n="mech_kicker"></p>
+      <h2 data-i18n="mech_title"></h2>
+      <p class="prose" data-i18n="mech_intro"></p>
+      <div class="screen table-screen"><table id="rings"></table></div>
+      <ul class="takeaways" id="takeaways"></ul>
+    </section>
+
+    <section class="block">
+      <p class="kicker" data-i18n="hall_kicker"></p>
+      <h2 data-i18n="hall_title"></h2>
+      <p class="prose" data-i18n="hall_intro"></p>
+      <ul class="ribbons" id="ribbons"></ul>
+      <div id="hall"></div>
+      <p><a class="cta" id="hall-cta" data-i18n="hall_cta"
+            href="https://github.com/mguillaudeux/rage-against-the-radar/issues/new?template=hall-of-fame.yml"></a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n-html="foot_sources"></p>
+    <p data-i18n="foot_legal"></p>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

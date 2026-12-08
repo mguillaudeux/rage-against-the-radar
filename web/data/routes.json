@@ -1,0 +1,2403 @@
+{
+ "mechanics": {
+  "goal": 40,
+  "rings": [
+   {
+    "ring": 1,
+    "tiles": 8,
+    "capture": {
+     "violent": 0.33,
+     "looks_violent": 0.331,
+     "trust": 0.7976
+    },
+    "ko": {
+     "violent": 0.23,
+     "looks_violent": 0.261,
+     "trust": 0.705
+    }
+   },
+   {
+    "ring": 2,
+    "tiles": 16,
+    "capture": {
+     "violent": 0.53,
+     "looks_violent": 0.471,
+     "trust": 0.9002
+    },
+    "ko": {
+     "violent": 0.43,
+     "looks_violent": 0.401,
+     "trust": 0.8579
+    }
+   },
+   {
+    "ring": 3,
+    "tiles": 24,
+    "capture": {
+     "violent": 0.73,
+     "looks_violent": 0.611,
+     "trust": 0.9558
+    },
+    "ko": {
+     "violent": 0.63,
+     "looks_violent": 0.541,
+     "trust": 0.9316
+    }
+   },
+   {
+    "ring": 4,
+    "tiles": 32,
+    "capture": {
+     "violent": 0.93,
+     "looks_violent": 0.751,
+     "trust": 0.9907
+    },
+    "ko": {
+     "violent": 0.83,
+     "looks_violent": 0.681,
+     "trust": 0.975
+    }
+   }
+  ],
+  "tables": {
+   "capture": [
+    33,
+    53,
+    73,
+    93
+   ],
+   "ko": [
+    23,
+    43,
+    63,
+    83
+   ]
+  },
+  "floor_reach_goal": {
+   "capture": 0.694,
+   "ko": 0.3731
+  },
+  "lies": {
+   "violent_looks_regular": 0.2,
+   "regular_looks_violent": 0.1
+  },
+  "music": {
+   "base": 0.02,
+   "birthday": 0.04
+  },
+  "recharge_steps": 50,
+  "shiny_at_goal": 100,
+  "grades": [
+   {
+    "id": "balade",
+    "below": 60
+   },
+   {
+    "id": "endurance",
+    "below": 120
+   },
+   {
+    "id": "tenacite",
+    "below": 240
+   },
+   {
+    "id": "cauchemar",
+    "below": 480
+   },
+   {
+    "id": "naufrage",
+    "below": null
+   }
+  ]
+ },
+ "routes": [
+  {
+   "id": "route-15",
+   "name": {
+    "fr": "Route 15 · Chemin Brun",
+    "en": "Route 15 · Brun Way"
+   },
+   "status": "a-verifier",
+   "doubts": {
+    "fr": [
+     "La bande du bas fait-elle bien 8 cases de large ?",
+     "Le couloir fait-il 4 cases de large à côté du massif, puis 2 cases au-dessus ?",
+     "La rangée juste sous le massif est-elle bien de l'herbe ?",
+     "Les fleurs rouges ne sont pas encore relevées case par case : elles sont dessinées pour le repère, pas comptées dans les anneaux."
+    ],
+    "en": [
+     "Is the bottom strip really 8 tiles wide?",
+     "Is the corridor 4 tiles wide next to the thicket, then 2 tiles above it?",
+     "Is the row right below the thicket really tall grass?",
+     "The red flowers are not mapped tile by tile yet: they are drawn as a landmark, not counted in the rings."
+    ]
+   },
+   "legend": {
+    "h": "herbe",
+    "f": "fleurs-rouges",
+    "b": "massif",
+    "#": "cloture",
+    "p": "chemin"
+   },
+   "rows": [
+    "pphh........",
+    "pphh........",
+    "pphh........",
+    "pphh........",
+    "pphh########",
+    "pphh#ffffff#",
+    "pphh#ffffff#",
+    "pphh#ffffff#",
+    "pphh#ffffff#",
+    "pphhhh######",
+    "pphhhhbbbb..",
+    "pphhhhbbbb..",
+    "pphhhhbbbb..",
+    "pphhhhhhhhpp",
+    "pphhhhhhhhpp",
+    "pphhhhhhhppp",
+    "ppphhhhhpppp",
+    "pppphhhhpppp",
+    "pppppppppppp"
+   ],
+   "landmarks": [
+    {
+     "xy": [
+      7.5,
+      11
+     ],
+     "fr": "massif",
+     "en": "thicket"
+    },
+    {
+     "xy": [
+      7.5,
+      3
+     ],
+     "fr": "fleurs rouges",
+     "en": "red flowers"
+    }
+   ],
+   "pokemon": [
+    {
+     "dex": 262,
+     "fr": "Grahyèna",
+     "en": "Mightyena",
+     "versions": [
+      "x"
+     ],
+     "best": {
+      "zone": "h",
+      "rate": 30,
+      "capture": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1252,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1043,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0834,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0209,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.146,
+       "entry_success": 0.9935,
+       "reach_goal": 0.7747,
+       "resets": 245.4,
+       "start_radars": 3.3,
+       "effort": 321.0,
+       "grade": "cauchemar",
+       "shiny_radar": 0.0121
+      },
+      "ko": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1135,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.0946,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0757,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0189,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.1324,
+       "entry_success": 0.9825,
+       "reach_goal": 0.5028,
+       "resets": 272.8,
+       "start_radars": 3.3,
+       "effort": 549.2,
+       "grade": "naufrage",
+       "shiny_radar": 0.0099
+      }
+     }
+    },
+    {
+     "dex": 451,
+     "fr": "Rapion",
+     "en": "Skorupi",
+     "versions": [
+      "x",
+      "y"
+     ],
+     "best": {
+      "zone": "h",
+      "rate": 20,
+      "capture": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1252,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1043,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0834,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0209,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.146,
+       "entry_success": 0.9925,
+       "reach_goal": 0.7468,
+       "resets": 245.4,
+       "start_radars": 5.0,
+       "effort": 335.2,
+       "grade": "cauchemar",
+       "shiny_radar": 0.0121
+      },
+      "ko": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1135,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.0946,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0757,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0189,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.1324,
+       "entry_success": 0.98,
+       "reach_goal": 0.4553,
+       "resets": 272.8,
+       "start_radars": 5.0,
+       "effort": 610.1,
+       "grade": "naufrage",
+       "shiny_radar": 0.0099
+      }
+     }
+    },
+    {
+     "dex": 505,
+     "fr": "Miradar",
+     "en": "Watchog",
+     "versions": [
+      "x",
+      "y"
+     ],
+     "best": {
+      "zone": "h",
+      "rate": 10,
+      "capture": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1252,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1043,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0834,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0209,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.146,
+       "entry_success": 0.9916,
+       "reach_goal": 0.72,
+       "resets": 245.4,
+       "start_radars": 10.0,
+       "effort": 354.7,
+       "grade": "cauchemar",
+       "shiny_radar": 0.0121
+      },
+      "ko": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1135,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.0946,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0757,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0189,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.1324,
+       "entry_success": 0.9775,
+       "reach_goal": 0.4122,
+       "resets": 272.8,
+       "start_radars": 10.0,
+       "effort": 686.1,
+       "grade": "naufrage",
+       "shiny_radar": 0.0099
+      }
+     }
+    },
+    {
+     "dex": 510,
+     "fr": "Léopardus",
+     "en": "Liepard",
+     "versions": [
+      "y"
+     ],
+     "best": {
+      "zone": "h",
+      "rate": 30,
+      "capture": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1252,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1043,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0834,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0209,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.146,
+       "entry_success": 0.9935,
+       "reach_goal": 0.7747,
+       "resets": 245.4,
+       "start_radars": 3.3,
+       "effort": 321.0,
+       "grade": "cauchemar",
+       "shiny_radar": 0.0121
+      },
+      "ko": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1135,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.0946,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0757,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0189,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.1324,
+       "entry_success": 0.9825,
+       "reach_goal": 0.5028,
+       "resets": 272.8,
+       "start_radars": 3.3,
+       "effort": 549.2,
+       "grade": "naufrage",
+       "shiny_radar": 0.0099
+      }
+     }
+    },
+    {
+     "dex": 590,
+     "fr": "Trompignon",
+     "en": "Foongus",
+     "versions": [
+      "x",
+      "y"
+     ],
+     "best": {
+      "zone": "h",
+      "rate": 20,
+      "capture": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1252,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1043,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0834,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0209,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.146,
+       "entry_success": 0.9925,
+       "reach_goal": 0.7468,
+       "resets": 245.4,
+       "start_radars": 5.0,
+       "effort": 335.2,
+       "grade": "cauchemar",
+       "shiny_radar": 0.0121
+      },
+      "ko": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1135,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.0946,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0757,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0189,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.1324,
+       "entry_success": 0.98,
+       "reach_goal": 0.4553,
+       "resets": 272.8,
+       "start_radars": 5.0,
+       "effort": 610.1,
+       "grade": "naufrage",
+       "shiny_radar": 0.0099
+      }
+     }
+    },
+    {
+     "dex": 624,
+     "fr": "Scalpion",
+     "en": "Pawniard",
+     "versions": [
+      "x",
+      "y"
+     ],
+     "best": {
+      "zone": "h",
+      "rate": 10,
+      "capture": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1252,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1043,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0834,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0209,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.146,
+       "entry_success": 0.9916,
+       "reach_goal": 0.72,
+       "resets": 245.4,
+       "start_radars": 10.0,
+       "effort": 354.7,
+       "grade": "cauchemar",
+       "shiny_radar": 0.0121
+      },
+      "ko": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1135,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.0946,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0757,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0189,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.1324,
+       "entry_success": 0.9775,
+       "reach_goal": 0.4122,
+       "resets": 272.8,
+       "start_radars": 10.0,
+       "effort": 686.1,
+       "grade": "naufrage",
+       "shiny_radar": 0.0099
+      }
+     }
+    },
+    {
+     "dex": 707,
+     "fr": "Trousselin",
+     "en": "Klefki",
+     "versions": [
+      "x",
+      "y"
+     ],
+     "best": {
+      "zone": "h",
+      "rate": 10,
+      "capture": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1252,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1043,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0834,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0209,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0626,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.146,
+       "entry_success": 0.9916,
+       "reach_goal": 0.72,
+       "resets": 245.4,
+       "start_radars": 10.0,
+       "effort": 354.7,
+       "grade": "cauchemar",
+       "shiny_radar": 0.0121
+      },
+      "ko": {
+       "start": [
+        7,
+        14
+       ],
+       "targets": [
+        {
+         "n": 1,
+         "xy": [
+          3,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.1135,
+         "risk": 0.0
+        },
+        {
+         "n": 2,
+         "xy": [
+          4,
+          10
+         ],
+         "next_targets": 5,
+         "next_hit": 0.0946,
+         "risk": 0.0
+        },
+        {
+         "n": 3,
+         "xy": [
+          3,
+          11
+         ],
+         "next_targets": 4,
+         "next_hit": 0.0757,
+         "risk": 0.0
+        },
+        {
+         "n": 4,
+         "xy": [
+          3,
+          12
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        },
+        {
+         "n": 5,
+         "xy": [
+          3,
+          13
+         ],
+         "next_targets": 1,
+         "next_hit": 0.0189,
+         "risk": 0.0
+        },
+        {
+         "n": 6,
+         "xy": [
+          3,
+          14
+         ],
+         "next_targets": 3,
+         "next_hit": 0.0568,
+         "risk": 0.0
+        }
+       ],
+       "safe": [
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         14
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         14
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         16
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         15
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         7,
+         14
+        ]
+       ],
+       "tolerance": 0.0,
+       "start_risk": 0.0,
+       "hit_rate": 0.1324,
+       "entry_success": 0.9775,
+       "reach_goal": 0.4122,
+       "resets": 272.8,
+       "start_radars": 10.0,
+       "effort": 686.1,
+       "grade": "naufrage",
+       "shiny_radar": 0.0099
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "hall": []
+}
