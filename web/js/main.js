@@ -63,6 +63,19 @@ function choose(dex) {
   render();
 }
 
+// Une carte : étiquette ou voyant, titre, chiffre clé, une phrase.
+function card({ tag = "", tone = "", title, fig = "", text }) {
+  const head = [];
+  if (tone) { const led = node("i", { className: "led" }); led.dataset.tone = tone; head.push(led); }
+  head.push(tag || title);
+  return node("li", { className: "card" }, [
+    node("div", { className: "card-tag" }, head),
+    ...(tag && title ? [node("h4", { textContent: title })] : []),
+    ...(fig ? [node("div", { className: "card-fig", textContent: fig })] : []),
+    node("p", { textContent: text }),
+  ]);
+}
+
 function figure(label, value, small = "") {
   return node("div", {}, [
     node("dt", { textContent: label }),
@@ -113,28 +126,29 @@ function renderPlan() {
   const m = state.data.mechanics;
   const ring4 = m.rings[3];
   const both = pokemon.best;
-  const li = (key, vars) => node("li", { textContent: t(lang, key, vars) });
-  $("steps").replaceChildren(
-    li("step_start", { name: pokemon[lang], start: num(plan.start_radars, lang) }),
-    li("step_target", { ring: ring4.ring }),
-    li("step_reset", { steps: m.recharge_steps, resets: num(plan.resets, lang) }),
-    li("step_capture", {
-      ring: ring4.ring, ko: pct(ring4.ko.violent, lang), capture: pct(ring4.capture.violent, lang),
-      reachKo: pct(both.ko.reach_goal, lang), reachCapture: pct(both.capture.reach_goal, lang),
-    }),
-    li("step_shiny", { goal: m.goal, shiny: oneIn(plan.shiny_radar, lang) }),
-  );
+  const vars = {
+    name: pokemon[lang], start: num(plan.start_radars, lang), ring: ring4.ring, count: plan.targets.length,
+    steps: m.recharge_steps, resets: num(plan.resets, lang), goal: m.goal, shiny: oneIn(plan.shiny_radar, lang),
+    ko: pct(ring4.ko.violent, lang), capture: pct(ring4.capture.violent, lang),
+    reachKo: pct(both.ko.reach_goal, lang), reachCapture: pct(both.capture.reach_goal, lang),
+  };
+  $("steps").replaceChildren(...["start", "target", "reset", "capture", "shiny"].map((k, i) => card({
+    tag: String(i + 1).padStart(2, "0"), title: t(lang, `step_${k}_t`, vars),
+    fig: t(lang, `step_${k}_fig`, vars), text: t(lang, `step_${k}`, vars),
+  })));
   const worst = Math.max(...plan.targets.map((x) => x.risk));
+  const none = t(lang, "risk_none");
   const risks = [
-    li("risk_entry", { ring: ring4.ring, fail: oneIn(1 - plan.entry_success, lang) }),
-    plan.start_risk ? li("risk_start", { risk: pct(plan.start_risk, lang, 1) }) : li("risk_start_zero"),
-    worst ? li("risk_targets", { tolerance: pct(worst, lang, 1) }) : li("risk_targets_zero"),
-    li("risk_decoy", { ring: ring4.ring }),
+    card({ tone: "warn", title: t(lang, "risk_entry_t"), fig: t(lang, "unit_one_in", { n: oneIn(1 - plan.entry_success, lang) }), text: t(lang, "risk_entry") }),
+    card({ tone: plan.start_risk ? "bad" : "ok", title: t(lang, "risk_start_t"), fig: plan.start_risk ? pct(plan.start_risk, lang, 1) : none, text: t(lang, plan.start_risk ? "risk_start" : "risk_start_zero") }),
+    card({ tone: worst ? "bad" : "ok", title: t(lang, "risk_targets_t"), fig: worst ? pct(worst, lang, 1) : none, text: t(lang, worst ? "risk_targets" : "risk_targets_zero") }),
+    card({ tone: "ok", title: t(lang, "risk_decoy_t"), fig: t(lang, "risk_decoy_fig"), text: t(lang, "risk_decoy", vars) }),
   ];
   if (route.status !== "verifiee") {
-    risks.push(node("li", { textContent: t(lang, "risk_grid") }, [
-      node("ul", {}, route.doubts[lang].map((d) => node("li", { textContent: d }))),
-    ]));
+    const check = card({ tone: "warn", title: t(lang, "risk_grid_t"), text: t(lang, "risk_grid") });
+    check.classList.add("check");
+    check.append(node("ul", {}, route.doubts[lang].map((d) => node("li", { textContent: d }))));
+    risks.push(check);
   }
   $("risks").replaceChildren(...risks);
 }
@@ -151,15 +165,14 @@ function renderMechanics() {
     ].map((v) => node("td", { textContent: v })))),
   );
   const ring = m.rings[3].ring;
-  const li = (key, vars = {}) => node("li", { textContent: t(lang, key, vars) });
+  const tv = { ring, shiny: m.shiny_at_goal, musicBirthday: pct(m.music.birthday, lang), draws: m.rings.length + 1 };
+  const take = (k, fig = "") => card({ tag: t(lang, `take_${k}_t`), title: "", fig, text: t(lang, `take_${k}`, tv) });
   $("takeaways").replaceChildren(
-    li("take_draw"), li("take_rates"),
-    li("take_lies", {
-      violentLooksRegular: pct(m.lies.violent_looks_regular, lang),
-      regularLooksViolent: pct(m.lies.regular_looks_violent, lang),
-    }),
-    li("take_floor", { ring, floorCapture: pct(m.floor_reach_goal.capture, lang), floorKo: pct(m.floor_reach_goal.ko, lang) }),
-    li("take_music", { music: pct(m.music.base, lang), musicBirthday: pct(m.music.birthday, lang), shiny: m.shiny_at_goal }),
+    take("draw", t(lang, "take_draw_fig", tv)),
+    take("rates"),
+    take("lies", `${pct(m.lies.violent_looks_regular, lang)} · ${pct(m.lies.regular_looks_violent, lang)}`),
+    take("floor", `${pct(m.floor_reach_goal.capture, lang)} · ${pct(m.floor_reach_goal.ko, lang)}`),
+    take("music", pct(m.music.base, lang)),
   );
   $("ribbons").replaceChildren(...m.grades.map((g) => {
     const item = node("li", {}, [

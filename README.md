@@ -16,6 +16,10 @@ Exemple, Scalpion sur la route 15 : 6 cibles depuis R, 72 % de chances d'aller �
 
 ![La même page en anglais](docs/captures/01-plan-bureau-en.png)
 
+Sous la carte, la marche à suivre en cinq étapes et les risques qui restent, chacun avec son chiffre :
+
+![La marche à suivre et les risques](docs/captures/02-marche-et-risques-fr.png)
+
 ## Ce que le radar fait vraiment
 
 ![Les anneaux et leurs taux](docs/captures/04-mecaniques-fr.png)
