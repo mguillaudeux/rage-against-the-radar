@@ -26,16 +26,16 @@ try:
                 page.on(
                     "console", lambda m, e=errors: e.append(m.text) if m.type == "error" else None
                 )
-                page.goto(f"http://localhost:8765/?lang={lang}")
+                page.goto(f"http://localhost:8765/?lieu=route-15-herbe&pk=624-xy&lang={lang}")
                 page.wait_for_selector("#map svg")
                 page.wait_for_load_state("networkidle")
                 page.locator(".device").screenshot(path=OUT / f"01-plan-{name}-{lang}.png")
                 page.screenshot(path=OUT / f"00-page-{name}-{lang}.png", full_page=True)
-                if name == "bureau" and lang == "fr":
-                    labels = ("02-marche-a-suivre", "06-comprendre", "04-mecaniques", "05-rubans")
+                if name == "bureau" and lang == "en":
+                    labels = ("02-how-to-run-it", "03-figures", "04-under-the-hood", "05-ribbons")
                     for i, label in enumerate(labels):
                         block = page.locator("section.block").nth(i)
-                        block.screenshot(path=OUT / f"{label}-fr.png")
+                        block.screenshot(path=OUT / f"{label}-en.png")
                 if name == "bureau":
                     page.locator("#search").click()
                     page.locator(".device").screenshot(path=OUT / f"02-recherche-{lang}.png")

@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rage Against the Radar</title>
   <meta name="description" content="Poké Radar, Pokémon X et Y : où lancer le radar, quelles cases viser, et ce que tu risques.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rage Against the Radar">
+  <meta property="og:description" content="Poké Radar chaining in Pokémon X and Y: where to stand, which tiles to aim for, and your real odds.">
+  <meta property="og:image" content="https://mguillaudeux.github.io/rage-against-the-radar/img/og.png">
+  <meta property="og:url" content="https://mguillaudeux.github.io/rage-against-the-radar/">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -63,7 +69,7 @@
           <li><i class="sw sw-ring"></i><span data-i18n="leg_ring"></span></li>
           <li><i class="sw sw-safe"></i><span data-i18n="leg_safe"></span></li>
         </ul>
-        <p class="hint"><span id="map-hint"></span> <button type="button" id="map-reset" hidden data-i18n="map_reset"></button></p>
+        <p class="hint"><span id="map-hint"></span> <button type="button" id="map-reset" hidden data-i18n="map_reset"></button><button type="button" id="map-zoom" hidden></button></p>
         <p class="hint note" id="map-note" hidden></p>
       </div>
 
@@ -98,6 +104,7 @@
   </main>
 
   <footer>
+    <p data-i18n-html="foot_feedback"></p>
     <p data-i18n-html="foot_sources"></p>
     <p data-i18n="foot_legal"></p>
   </footer>

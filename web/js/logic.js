@@ -15,6 +15,19 @@ export function filterPokemon(list, query, lang) {
     .sort((a, b) => a[lang].localeCompare(b[lang], lang) || a.key.localeCompare(b.key));
 }
 
+// Recherche dans tous les lieux : ceux du lieu courant d'abord, puis les autres du plus facile
+// au plus dur. Sans texte, seulement le lieu courant.
+export function searchEverywhere(routes, currentId, query, lang, limit = 14) {
+  const here = routes.find((r) => r.id === currentId);
+  const local = filterPokemon(here.pokemon, query, lang).map((p) => ({ route: here, p }));
+  if (!normalize(query)) return local;
+  const elsewhere = routes
+    .filter((r) => r.id !== currentId)
+    .flatMap((r) => filterPokemon(r.pokemon, query, lang).map((p) => ({ route: r, p })))
+    .sort((a, b) => a.p.best.capture.effort - b.p.best.capture.effort);
+  return [...local, ...elsewhere].slice(0, limit);
+}
+
 export function pct(value, lang, digits = 0) {
   const text = (value * 100).toFixed(digits);
   return lang === "fr" ? `${text.replace(".", ",")} %` : `${text}%`;

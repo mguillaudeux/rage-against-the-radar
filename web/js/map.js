@@ -37,11 +37,18 @@ function tile(g, kind, x, y, vertical = false) {
   }
 }
 
-export function drawMap(container, route, plan, lang, zone = null) {
+export const BIG = 20; // au-delà, on cadre par défaut autour de R
+
+export function drawMap(container, route, plan, lang, zone = null, focus = false) {
   const rows = route.rows;
   const w = rows[0].length, h = rows.length;
+  const [fx, fy] = plan?.start ?? [0, 0];
+  const R = 7; // cases visibles de part et d'autre de R quand on cadre
+  const box = focus
+    ? [(fx - R) * T, (fy - R) * T, (2 * R + 1) * T, (2 * R + 1) * T]
+    : [-PAD * T, -PAD * T, (w + 2 * PAD) * T, (h + 2 * PAD) * T];
   const svg = el("svg", {
-    viewBox: `${-PAD * T} ${-PAD * T} ${(w + 2 * PAD) * T} ${(h + 2 * PAD) * T}`,
+    viewBox: box.join(" "),
     role: "img",
   });
   const ground = el("g", {}, svg);

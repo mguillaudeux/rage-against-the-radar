@@ -104,3 +104,14 @@ test("une case hors de la zone ne donne pas de plan, une case sans cible le dit"
   assert.equal(evaluateStart({ ...base, start: [0, 0] }), null);
   assert.equal(evaluateStart({ ...base, start: [4, 15] }).none, true);
 });
+
+test("la recherche couvre tout Kalos : le lieu courant d'abord, puis les autres du plus facile au plus dur", async () => {
+  const { searchEverywhere } = await import("../js/logic.js");
+  const found = searchEverywhere(data.routes, "baie-azur-herbe", "boustiflor", "fr");
+  assert.ok(found.length >= 3 && found.every((f) => f.p.fr === "Boustiflor"));
+  const efforts = found.map((f) => f.p.best.capture.effort);
+  assert.deepEqual(efforts, [...efforts].sort((a, b) => a - b));
+  const local = searchEverywhere(data.routes, "baie-azur-herbe", "", "fr");
+  assert.ok(local.every((f) => f.route.id === "baie-azur-herbe"));
+  assert.equal(searchEverywhere(data.routes, "baie-azur-herbe", "ramol", "fr")[0].route.id, "baie-azur-herbe");
+});

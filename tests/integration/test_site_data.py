@@ -63,11 +63,23 @@ def test_le_classement_retrouve_celui_de_la_communaute_aux_deux_bouts() -> None:
 def test_les_chiffres_du_readme_sortent_du_json() -> None:
     best = next(p for p in _route("route-15-herbe")["pokemon"] if p["fr"] == "Scalpion")["best"]
     capture, ko = best["capture"], best["ko"]
-    grades = {"cauchemar": "Ruban Cauchemar"}
+    grades = {"cauchemar": "Nightmare Ribbon"}
     sentence = (
-        f"Exemple, Scalpion sur la route 15 : {len(capture['targets'])} cibles depuis R, "
-        f"{capture['reach_goal']:.0%} de chances d'aller à 40 en capturant, "
-        f"{ko['reach_goal']:.0%} en mettant K.O., "
-        f"et environ {capture['resets']:.0f} relances à prévoir. {grades[capture['grade']]}."
-    ).replace("%", " %")
-    assert sentence in (ROOT / "README.md").read_text(encoding="utf-8")
+        f"Pawniard on Route 15: {len(capture['targets'])} targets from R, "
+        f"a {capture['reach_goal']:.0%} chance of reaching 40 if you catch, "
+        f"{ko['reach_goal']:.0%} if you knock out, "
+        f"and about {capture['resets']:.0f} resets along the way. {grades[capture['grade']]}."
+    )
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert sentence in readme
+    mech = json.loads(PUBLISHED.read_text(encoding="utf-8"))["mechanics"]
+    ring4 = mech["rings"][3]
+    assert f"{ring4['ko']['violent']:.0%} after a knock-out" in readme
+    assert f"{ring4['capture']['violent']:.0%} after a catch" in readme
+    pokemon = {p["fr"] + "".join(p["versions"]) for r in _all_routes() for p in r["pokemon"]}
+    assert f"the {len(pokemon)} Pokémon" in readme
+
+
+def _all_routes() -> list[dict[str, Any]]:
+    routes: list[dict[str, Any]] = json.loads(PUBLISHED.read_text(encoding="utf-8"))["routes"]
+    return routes

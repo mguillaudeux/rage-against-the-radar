@@ -123,6 +123,7 @@ select:focus-visible, #search:focus-visible, button:focus-visible, a:focus-visib
 .sheet-sub { font: .64rem var(--pixel); color: var(--gris); text-transform: uppercase; display: flex; gap: 8px; align-items: center; margin-top: 4px; }
 .ribbon { margin: 14px 0; padding: 10px 12px; border-radius: 12px; background: var(--ecran); color: var(--phosphore); }
 .ribbon small { display: block; font: .6rem var(--pixel); color: var(--ecran-txt); text-transform: uppercase; }
+.ribbon em { display: block; font-style: normal; font-size: .82rem; color: var(--ecran-txt); margin-top: 2px; }
 .ribbon strong { font: 600 1.25rem var(--display); }
 .ribbon[data-grade="cauchemar"], .ribbon[data-grade="naufrage"] { color: var(--corail); }
 .ribbon[data-grade="tenacite"] { color: var(--ambre); }
