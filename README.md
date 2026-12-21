@@ -28,9 +28,15 @@ The model follows the disassembly of the X/Y radar published by Anubis in 2025, 
 - When a patch shakes, the game decides whether it is **sure to hold your Pokémon** or holds a random encounter. In ring 4 that is 83% after a knock-out and 93% after a catch.
 - **Patches lie.** A guaranteed patch can look regular, and a random one can look like it is shaking hard. So a chain can break even when you do everything right.
 
-Each figure on the sheet has a short explanation on the site, and the full model is in [`src/ratr/radar.py`](src/ratr/radar.py).
+Tap any line of the sheet on the site to see where its number comes from. The full model is in [`src/ratr/radar.py`](src/ratr/radar.py).
 
-![Where the figures come from](docs/captures/03-figures-en.png)
+![Under the radar's hood](docs/captures/04-under-the-hood-en.png)
+
+## Why this exists
+
+I started chaining with the radar in X and Y, broke a lot of Absol chains, and came back to it when the Pokémon Bank shutdown was announced. Absol and Pawniard kept breaking because no grass shook at all, so I dug into the mechanics and built the tool I wanted back then. The longer version is on the site.
+
+![Why this exists](docs/captures/03-why-this-exists-en.png)
 
 ## The ribbons
 

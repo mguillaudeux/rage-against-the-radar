@@ -25,9 +25,9 @@
 
   <main>
     <section class="intro">
-      <p class="kicker" data-i18n="kicker"></p>
       <h1>Rage Against<br>the Radar</h1>
       <p class="lead" data-i18n="lead"></p>
+      <p class="byline" data-i18n-html="byline"></p>
     </section>
 
     <section class="device" aria-labelledby="device-title">
@@ -50,11 +50,6 @@
             <button type="button" data-mode="ko" data-i18n="mode_ko"></button>
           </div>
         </div>
-        <div class="rules">
-          <h3 data-i18n="rules_title"></h3>
-          <ol id="rules"></ol>
-          <p class="myth" data-i18n="rules_myth"></p>
-        </div>
       </div>
 
       <div class="screen">
@@ -74,32 +69,40 @@
       </div>
 
       <aside class="sheet" id="sheet"></aside>
+
+      <div class="rules">
+        <h3 data-i18n="rules_title"></h3>
+        <ol id="rules"></ol>
+        <p class="myth" data-i18n="rules_myth"></p>
+      </div>
     </section>
 
     <section class="block" id="plan-block">
       <h2 data-i18n="plan_title"></h2>
-      <ol class="cards steps" id="steps"></ol>
+      <ol class="steps" id="steps"></ol>
+    </section>
+
+    <section class="block story" id="story">
+      <h2 data-i18n="story_title"></h2>
+      <p data-i18n="story_p1"></p>
+      <p data-i18n="story_p2"></p>
+      <p data-i18n="story_p3"></p>
+      <p data-i18n="story_p4"></p>
+      <p class="sign" data-i18n="story_sign"></p>
     </section>
 
     <section class="block">
-      <h2 data-i18n="exp_title"></h2>
-      <p class="prose" data-i18n="exp_intro"></p>
-      <ul class="cards" id="explain"></ul>
-    </section>
-
-    <section class="block">
-      <p class="kicker" data-i18n="mech_kicker"></p>
       <h2 data-i18n="mech_title"></h2>
       <p class="prose" data-i18n="mech_intro"></p>
+      <p class="prose" data-i18n="exp_intro"></p>
       <div class="screen table-screen"><table id="rings"></table></div>
-      <ul class="cards takeaways" id="takeaways"></ul>
+      <ul class="facts" id="takeaways"></ul>
     </section>
 
     <section class="block">
-      <p class="kicker" data-i18n="ribbon_kicker"></p>
       <h2 data-i18n="ribbon_title"></h2>
       <p class="prose" data-i18n="ribbon_intro"></p>
-      <ul class="ribbons" id="ribbons"></ul>
+      <ol class="scale" id="ribbons"></ol>
     </section>
   </main>
 

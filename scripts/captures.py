@@ -32,7 +32,12 @@ try:
                 page.locator(".device").screenshot(path=OUT / f"01-plan-{name}-{lang}.png")
                 page.screenshot(path=OUT / f"00-page-{name}-{lang}.png", full_page=True)
                 if name == "bureau" and lang == "en":
-                    labels = ("02-how-to-run-it", "03-figures", "04-under-the-hood", "05-ribbons")
+                    labels = (
+                        "02-how-to-run-it",
+                        "03-why-this-exists",
+                        "04-under-the-hood",
+                        "05-ribbons",
+                    )
                     for i, label in enumerate(labels):
                         block = page.locator("section.block").nth(i)
                         block.screenshot(path=OUT / f"{label}-en.png")

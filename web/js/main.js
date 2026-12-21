@@ -78,24 +78,28 @@ function choose(key, routeId = state.route) {
   render();
 }
 
-// Une carte : étiquette ou voyant, titre, chiffre clé, une phrase.
-function card({ tag = "", tone = "", title, fig = "", text }) {
-  const head = [];
-  if (tone) { const led = node("i", { className: "led" }); led.dataset.tone = tone; head.push(led); }
-  head.push(tag || title);
-  return node("li", { className: "card" }, [
-    node("div", { className: "card-tag" }, head),
-    ...(tag && title ? [node("h4", { textContent: title })] : []),
-    ...(fig ? [node("div", { className: "card-fig", textContent: fig })] : []),
-    node("p", { textContent: text }),
-  ]);
+// Les variables communes aux textes explicatifs (toutes tirées des données).
+function textVars() {
+  const { lang } = state;
+  const { pokemon } = current();
+  const m = state.data.mechanics;
+  const r4 = m.rings[3];
+  return {
+    name: pokemon[lang], ring: r4.ring, steps: m.recharge_steps, goal: m.goal, links: m.goal - 1,
+    slots: 4 * (2 * r4.ring + 1), shiny: m.shiny_at_goal,
+    ko: pct(r4.ko.violent, lang), capture: pct(r4.capture.violent, lang),
+    lookKo: pct(r4.ko.looks_violent, lang), lookCapture: pct(r4.capture.looks_violent, lang),
+    trustKo: pct(r4.ko.trust, lang, 1), trustCapture: pct(r4.capture.trust, lang, 1),
+  };
 }
 
-function figure(label, value, small = "", tone = "") {
-  const dt = node("dt", {}, []);
-  if (tone) { const led = node("i", { className: "led" }); led.dataset.tone = tone; dt.append(led); }
-  dt.append(label);
-  return node("div", {}, [dt, node("dd", {}, [value, ...(small ? [node("small", { textContent: small })] : [])])]);
+// Une ligne de la fiche : libellé, valeur, et l'explication qui se déplie au clic.
+function figure(label, value, why, small = "", tone = "") {
+  const name = node("span", { className: "fig-label" });
+  if (tone) { const led = node("i", { className: "led" }); led.dataset.tone = tone; name.append(led); }
+  name.append(label);
+  const val = node("span", { className: "fig-value" }, [value, ...(small ? [node("small", { textContent: small })] : [])]);
+  return node("details", { className: "fig" }, [node("summary", {}, [name, val]), node("p", { textContent: why })]);
 }
 
 function renderSheet() {
@@ -110,6 +114,8 @@ function renderSheet() {
     ]),
   ]);
   if (plan.none) { $("sheet").replaceChildren(head); return; }
+  const v = textVars();
+  const why = (k) => t(lang, `exp_${k}`, v);
   const other = mode === "capture" ? "ko" : "capture";
   const otherPlan = planFor(route, pokemon, other);
   const level = gradeLevel(plan.grade);
@@ -123,39 +129,35 @@ function renderSheet() {
     node("div", { className: "segs" }, GRADE_ORDER.map((_, i) => node("i", { className: i < level ? "on" : "" }))),
   ]);
   ribbon.dataset.grade = plan.grade;
-  $("sheet").replaceChildren(head, ribbon, node("dl", { className: "figures" }, [
-    figure(t(lang, "fig_reach", { goal: m.goal }), pct(plan.reach_goal, lang),
+  $("sheet").replaceChildren(head, ribbon, node("div", { className: "figures" }, [
+    figure(t(lang, "fig_reach", { goal: m.goal }), pct(plan.reach_goal, lang), why("reach"),
       otherPlan.none ? "" : t(lang, `fig_reach_other_${other}`, { value: pct(otherPlan.reach_goal, lang) })),
-    figure(t(lang, "fig_targets"), String(plan.targets.length)),
-    figure(t(lang, "fig_hit"), one(plan.hit_rate)),
-    figure(t(lang, "fig_resets"), `≈ ${num(plan.resets, lang)}`, t(lang, "unit_steps", { steps: m.recharge_steps })),
-    figure(t(lang, "fig_start"), `≈ ${num(plan.start_radars, lang)}`),
-    figure(t(lang, "fig_entry"), one(1 - plan.entry_success), "", "warn"),
-    figure(t(lang, "fig_risk"), plan.start_risk ? pct(plan.start_risk, lang, 1) : none, "", plan.start_risk ? "bad" : "ok"),
-    figure(t(lang, "fig_after"), worst ? pct(worst, lang, 1) : none, "", worst ? "bad" : "ok"),
-    figure(t(lang, "fig_shiny", { goal: m.goal }), one(plan.shiny_radar)),
-  ]));
+    figure(t(lang, "fig_targets"), String(plan.targets.length), why("targets")),
+    figure(t(lang, "fig_hit"), one(plan.hit_rate), why("hit")),
+    figure(t(lang, "fig_resets"), `≈ ${num(plan.resets, lang)}`, why("resets"), t(lang, "unit_steps", { steps: m.recharge_steps })),
+    figure(t(lang, "fig_start"), `≈ ${num(plan.start_radars, lang)}`, why("start")),
+    figure(t(lang, "fig_entry"), one(1 - plan.entry_success), why("entry"), "", "warn"),
+    figure(t(lang, "fig_risk"), plan.start_risk ? pct(plan.start_risk, lang, 1) : none, why("risk"), "", plan.start_risk ? "bad" : "ok"),
+    figure(t(lang, "fig_after"), worst ? pct(worst, lang, 1) : none, why("after"), "", worst ? "bad" : "ok"),
+    figure(t(lang, "fig_shiny", { goal: m.goal }), one(plan.shiny_radar), why("shiny")),
+  ]), node("p", { className: "fig-hint", textContent: t(lang, "fig_hint") }));
 }
 
 function renderPlan() {
   const { lang } = state;
-  const { pokemon } = current();
-  const m = state.data.mechanics;
-  const r4 = m.rings[3];
-  const vars = {
-    name: pokemon[lang], ring: r4.ring, steps: m.recharge_steps, goal: m.goal, links: m.goal - 1,
-    slots: 4 * (2 * r4.ring + 1), shiny: m.shiny_at_goal,
-    ko: pct(r4.ko.violent, lang), capture: pct(r4.capture.violent, lang),
-    lookKo: pct(r4.ko.looks_violent, lang), lookCapture: pct(r4.capture.looks_violent, lang),
-    trustKo: pct(r4.ko.trust, lang, 1), trustCapture: pct(r4.capture.trust, lang, 1),
-  };
-  $("steps").replaceChildren(...["start", "target", "reset", "capture", "shiny"].map((k, i) => card({
-    tag: String(i + 1).padStart(2, "0"), title: t(lang, `step_${k}_t`, vars), text: t(lang, `step_${k}`, vars),
-  })));
-  const figs = ["reach", "targets", "hit", "resets", "start", "entry", "risk", "shiny"];
-  $("explain").replaceChildren(...figs.map((k) => card({
-    tag: t(lang, `fig_${k}`, vars), title: "", text: t(lang, `exp_${k}`, vars),
-  })));
+  const v = textVars();
+  $("steps").replaceChildren(...["start", "target", "reset", "capture", "shiny"].map((k) =>
+    node("li", {}, [node("h3", { textContent: t(lang, `step_${k}_t`, v) }), node("p", { textContent: t(lang, `step_${k}`, v) })])));
+}
+
+// Combien de Pokémon du site tombent dans chaque ruban, en capture.
+function ribbonCounts() {
+  const counts = {};
+  for (const r of state.data.routes) for (const p of r.pokemon) {
+    const g = p.best.capture.grade;
+    counts[g] = (counts[g] ?? 0) + 1;
+  }
+  return counts;
 }
 
 function renderMechanics() {
@@ -171,21 +173,28 @@ function renderMechanics() {
   );
   const ring = m.rings[3].ring;
   const tv = { ring, shiny: m.shiny_at_goal, musicBirthday: pct(m.music.birthday, lang), draws: m.rings.length + 1 };
-  const take = (k, fig = "") => card({ tag: t(lang, `take_${k}_t`), title: "", fig, text: t(lang, `take_${k}`, tv) });
+  const fact = (k, fig) => node("li", {}, [
+    node("strong", { textContent: `${t(lang, `take_${k}_t`)} · ${fig}.` }), " ", t(lang, `take_${k}`, tv),
+  ]);
   $("takeaways").replaceChildren(
-    take("draw", t(lang, "take_draw_fig", tv)),
-    take("rates", `${pct(m.rings[3].ko.violent, lang)} · ${pct(m.rings[3].capture.violent, lang)}`),
-    take("lies", `${pct(m.lies.violent_looks_regular, lang)} · ${pct(m.lies.regular_looks_violent, lang)}`),
-    take("floor", `${pct(m.floor_reach_goal.capture, lang)} · ${pct(m.floor_reach_goal.ko, lang)}`),
-    take("decoy", t(lang, "take_decoy_fig", tv)),
-    take("music", pct(m.music.base, lang)),
+    fact("draw", t(lang, "take_draw_fig", tv)),
+    fact("rates", `${pct(m.rings[3].ko.violent, lang)} / ${pct(m.rings[3].capture.violent, lang)}`),
+    fact("lies", `${pct(m.lies.violent_looks_regular, lang)} / ${pct(m.lies.regular_looks_violent, lang)}`),
+    fact("floor", `${pct(m.floor_reach_goal.capture, lang)} / ${pct(m.floor_reach_goal.ko, lang)}`),
+    fact("decoy", t(lang, "take_decoy_fig", tv)),
+    fact("music", pct(m.music.base, lang)),
   );
+  const counts = ribbonCounts();
   $("ribbons").replaceChildren(...m.grades.map((g) => {
+    const n = counts[g.id] ?? 0;
     const item = node("li", {}, [
       node("strong", { textContent: t(lang, `grade_${g.id}`) }),
-      node("span", { textContent: g.below ? t(lang, "ribbon_below", { n: g.below }) : t(lang, "ribbon_above") }),
+      node("span", { className: "limit", textContent: g.below ? t(lang, "ribbon_below", { n: g.below }) : t(lang, "ribbon_above") }),
+      node("span", { className: "count", textContent: t(lang, "ribbon_count", { n }) }),
+      node("em", { textContent: t(lang, `tag_${g.id}`) }),
     ]);
     item.dataset.grade = g.id;
+    item.style.flexGrow = String(Math.max(n, 1));
     return item;
   }));
 }
